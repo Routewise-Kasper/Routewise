@@ -27,4 +27,5 @@
 | smart-vs-global.jpg | 光束射入棱镜节点，分成两道，下方线框网格 | smart-vs-global-mode |
 | troubleshooting-fiber.jpg | 一束发光光纤中间断裂，断口有暖色火花 | vpn-troubleshooting |
 | vpn-extension-ai-prompts.jpg | 模糊的聊天气泡从浏览器窗口涌出，汇入一束光 | free-vpn-extension-ai-prompts |
+| vpn-latency.jpg | （代码生成）青色点线波面在暗处起伏 | vpn-latency |
 | vpn-protocols.jpg | 三条质感不同的光轨延伸向消失点 | vpn-protocols |
