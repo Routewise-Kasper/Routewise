@@ -1,5 +1,17 @@
 # 发布记录与周报
 
+## 2026-11-29 · 每日发布（技巧，资讯顺延）
+- 发布：vpn-video-call-lag（技巧 / nettips，中英各 1 篇）
+  - zh：/tips/vpn-video-call-lag/ 《开了 VPN 视频通话卡顿？9 个立刻能试的办法》，目标关键词“VPN 视频通话卡顿”“开 VPN 微信视频卡”
+  - en：/en/tips/vpn-video-call-lag/ “Laggy Video Calls on a VPN: 9 Fixes to Try Right Now”，目标关键词 “VPN video call lag”、“Zoom lag VPN”
+- 轮换依据：上一条发的是指南（vpn-latency），今晚应发资讯；资讯核实不了，顺延到下一类技巧。下一晚优先补资讯
+- 资讯顺延原因：WebSearch（extended）找到 48 小时内的候选，如 TechRadar “Urban VPN under legal scrutiny over claims it harvested users' private AI prompts”，但本环境没有 WebFetch，代替的网页读取也被权限拒绝，读不到原文正文，无法核实诉讼方、时间和状态，按规则不发
+- 选题依据：backlog 中英两边都有“VPN 视频通话卡顿”；搜索结果里 Zoom/Teams 社区、宽带论坛有大量“开 VPN（含 WARP）后视频会议不稳定”的求助帖，V2EX 也有相关讨论；站内 vpn-latency 讲原理，本篇只讲可操作的技巧，关键词区分开（latency/ping vs video call lag）
+- 配图：lib-20261129-07.jpg（雨夜窗玻璃水珠映网络节点），已登记；图库剩 7 张未使用
+- 去 AI 味：中文扫描唯一“高”项为 front matter faq 误报；删去“最”“保证”类措辞；英文已查破折号、not X but Y、三连排比、绝对化用语
+- 站点维护：发布前 main 构建正常（17+17 篇），无需修复
+- backlog：移出已发选题，新增 2 条（上行带宽 zh；Zoom unstable connection on VPN en）
+
 ## 2026-11-28 · 每日发布（指南）
 - 发布：vpn-latency（指南 / basics，中英各 1 篇）
   - zh：/guides/vpn-latency/ 《VPN 延迟高怎么办？延迟、抖动和丢包讲清楚》，目标关键词“VPN 延迟高”“ping 值多少正常”
