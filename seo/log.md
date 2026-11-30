@@ -1,5 +1,18 @@
 # 发布记录与周报
 
+## 2026-11-30 · 每日发布（指南，资讯再次顺延）
+- 发布：what-can-vpn-see（指南 / privacy，中英各 1 篇）
+  - zh：/guides/what-can-vpn-see/ 《VPN 能看到我的浏览记录吗？服务商能看到什么》，目标关键词“VPN 能看到浏览记录吗”“VPN 服务商能看到什么”
+  - en：/en/guides/what-can-vpn-see/ “Can Your VPN See Your Browsing History? What Providers See”，目标关键词 “can VPN see browsing history”、“what can VPN providers see”
+- 轮换依据：上一晚记录了“资讯顺延”，今晚优先补资讯；仍核实不了，顺延到轮换里资讯之后的指南。下一晚继续优先补资讯
+- 资讯顺延原因：WebSearch（extended）有 48 小时内候选（如 this.weekinsecurity.com 11-29 周报），但本环境没有 WebFetch，代替的网页读取再次被权限拒绝，读不到任何原始报道正文，按规则不发。连续三晚如此，需要运营在定时任务环境里开通网页读取，否则资讯版块会一直顺延
+- 选题依据：backlog 中文“VPN 隐私 — VPN 能看到我的哪些数据”；中英搜索结果里 Proton、Bitdefender、Windscribe、Check Point 等都有“VPN 能看到什么”专页（含多语言版本），需求明确；站内 how-vpn-works 只用一行表格带过，dns-leak 只讲 DNS，本篇讲服务商视角、日志类型和隐私政策检查清单，关键词不重叠
+- 配图：lib-20261129-05.jpg（雾中雷达屏扫出信号点），已登记；图库剩 5 张未使用
+- 去 AI 味：中文扫描“高”项仅剩 front matter faq 误报；顿号罗列压缩 5 处，加粗从 26 处减到约 10 处；删去“最”“保证”；英文已查破折号（0）、not X but Y、三连排比、绝对化用语（never/most 已改）
+- Hi快 相关只用 facts.md：智能模式国内直连、首次打开自动生成账号、App 内在线客服、绑定邮箱 2 小时试用、价格以官网为准；facts.md 没有日志政策信息，文中未写 Hi快 记录或不记录什么
+- 站点维护：发布前 main 构建正常（18+18 篇），无需修复；发布后 19+19 篇，站内链接全部可达
+- backlog：移出已发选题，新增 2 条（无日志 VPN zh；ECH en）
+
 ## 2026-11-29 · 每日发布（技巧，资讯顺延）
 - 发布：vpn-video-call-lag（技巧 / nettips，中英各 1 篇）
   - zh：/tips/vpn-video-call-lag/ 《开了 VPN 视频通话卡顿？9 个立刻能试的办法》，目标关键词“VPN 视频通话卡顿”“开 VPN 微信视频卡”

@@ -6,11 +6,12 @@
 - [zh] VPN 怎么用 — 第一次用 VPN：从下载到连上的完整步骤 — howto
 - [zh] iPhone VPN 设置 — iPhone 上怎么添加和管理 VPN 配置 — howto
 - [zh] 电脑 VPN 连不上 — Windows / Mac 上 VPN 连不上的排查方法 — troubleshooting
-- [zh] VPN 隐私 — VPN 能看到我的哪些数据？读懂隐私政策 — privacy
 - [zh] 出国旅行上网 — 出国旅行上网准备清单：漫游、eSIM 和 VPN — travel
 - [zh] 游戏延迟高 加速器 VPN 区别 — 游戏加速器和 VPN 有什么不同 — basics — 2026-11-28 调研“降低 ping”类搜索时发现，注意与 vpn-latency 区分关键词
 
 - [zh] 上行带宽 上传速度慢 — 上传速度为什么比下载慢？上行带宽对视频会议和直播的影响 — basics — 2026-11-29 写视频通话技巧时发现，可内链 vpn-video-call-lag
+
+- [zh] VPN 日志 无日志是什么意思 — “无日志 VPN”到底不记录什么？连接日志和活动日志 — privacy — 2026-11-30 写 what-can-vpn-see 时发现，可内链；注意不点名评价具体厂商
 
 ## English
 - [en] best VPN for China travel checklist — China Travel Apps Checklist: What to Download Before You Go — travel
@@ -19,3 +20,4 @@
 - [en] VPN not working on iPhone — VPN Not Working on iPhone? 8 Fixes — troubleshooting
 - [en] split tunneling iPhone Android — How to Use Split Tunneling on iPhone and Android — howto
 - [en] Zoom VPN unstable connection — Zoom Says “Unstable Connection” on a VPN: What It Means — troubleshooting — 2026-11-29 社区帖较多（含 WARP 相关），注意与 vpn-video-call-lag 区分
+- [en] encrypted client hello ECH — What Is Encrypted Client Hello (ECH) and Does It Hide the Sites You Visit? — privacy — 2026-11-30 写 what-can-vpn-see 时发现，可与 dns-leak 互链
