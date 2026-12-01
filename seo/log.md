@@ -1,5 +1,18 @@
 # 发布记录与周报
 
+## 2026-12-02 · 每日发布（资讯，补上顺延）
+- 发布：google-search-ai-training-opt-out（资讯 / ai，中英各 1 篇）
+  - zh：/news/google-search-ai-training-opt-out/ 《Google 搜索记录可单独关闭 AI 训练：开关怎么用》，目标关键词“Google 搜索记录 AI 训练”“关闭 Google AI 训练”
+  - en：/en/news/google-search-ai-training-opt-out/ “Google Lets You Opt Out of AI Training on Your Search History”，目标关键词 “Google search history AI training opt out”、“Search Services History”
+- 轮换依据：上一晚记录“资讯顺延”，今晚优先补资讯，已补上；下一晚按轮换发技巧（资讯→指南→资讯→技巧，上一组指南 what-can-vpn-see 之后本应是资讯，今晚已发）
+- 核实：Google 11-30 官方博客公告（48 小时内）。web-fetch 子代理读到 BleepingComputer（12-01，Mayank Parmar）与 MacRumors（11-30，Juli Clover）全文，文中事实均出自这两篇。直接读取 blog.google 与 therecord.media 报 PROVENANCE_REQUIRED（链接来自聚合页而非搜索结果，权限请求超时），usnews.com 报 client_error；聚合站 stateofsurveillance.org 提到的律所调查等内容未能在原始报道中核实，正文未写
+- 选题依据：与站内 AI/隐私系列相关、对普通用户有可操作性（设置入口、人工审核与 AI 训练两个开关的区别）；站内无重复关键词
+- 配图：lib-20261129-04.jpg（AI 芯片剖面），已登记；图库剩 4 张未使用
+- 去 AI 味：中文扫描“高”项仅 front matter faq/sources 误报；“最好”改为“不宜/尽量”；英文破折号 0、去掉 never、无 not X but Y
+- 未涉及 Hi快，无 /go/ 链接
+- 站点维护：发布前 main 构建正常（19+19 篇）；发布后 20+20 篇，站内链接均可达
+- 用量：WebSearch 4 次，web-fetch 6 次
+
 ## 2026-11-30 · 每日发布（指南，资讯再次顺延）
 - 发布：what-can-vpn-see（指南 / privacy，中英各 1 篇）
   - zh：/guides/what-can-vpn-see/ 《VPN 能看到我的浏览记录吗？服务商能看到什么》，目标关键词“VPN 能看到浏览记录吗”“VPN 服务商能看到什么”

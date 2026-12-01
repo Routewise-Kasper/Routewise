@@ -12,6 +12,7 @@
 - [zh] 上行带宽 上传速度慢 — 上传速度为什么比下载慢？上行带宽对视频会议和直播的影响 — basics — 2026-11-29 写视频通话技巧时发现，可内链 vpn-video-call-lag
 
 - [zh] VPN 日志 无日志是什么意思 — “无日志 VPN”到底不记录什么？连接日志和活动日志 — privacy — 2026-11-30 写 what-can-vpn-see 时发现，可内链；注意不点名评价具体厂商
+- [zh] Google Lens 隐私 拍照搜索 — 用 Google Lens、拍照搜题会被保存吗？识图工具的隐私设置 — privacy — 2026-12-02 写 Google AI 训练开关时发现，可内链 google-search-ai-training-opt-out
 
 ## English
 - [en] best VPN for China travel checklist — China Travel Apps Checklist: What to Download Before You Go — travel
