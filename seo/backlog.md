@@ -14,6 +14,8 @@
 - [zh] VPN 日志 无日志是什么意思 — “无日志 VPN”到底不记录什么？连接日志和活动日志 — privacy — 2026-11-30 写 what-can-vpn-see 时发现，可内链；注意不点名评价具体厂商
 - [zh] Google Lens 隐私 拍照搜索 — 用 Google Lens、拍照搜题会被保存吗？识图工具的隐私设置 — privacy — 2026-12-02 写 Google AI 训练开关时发现，可内链 google-search-ai-training-opt-out
 
+- [zh] Claude Gemini 开VPN 报错 地区不可用 — AI 工具提示“所在地区不可用”是怎么判断的 — aitips — 2026-12-03 写 chatgpt-vpn-errors 时发现，注意与本篇区分关键词
+
 ## English
 - [en] best VPN for China travel checklist — China Travel Apps Checklist: What to Download Before You Go — travel
 - [en] eSIM vs roaming China — eSIM vs Roaming vs Local SIM for a China Trip — travel
@@ -22,3 +24,4 @@
 - [en] split tunneling iPhone Android — How to Use Split Tunneling on iPhone and Android — howto
 - [en] Zoom VPN unstable connection — Zoom Says “Unstable Connection” on a VPN: What It Means — troubleshooting — 2026-11-29 社区帖较多（含 WARP 相关），注意与 vpn-video-call-lag 区分
 - [en] encrypted client hello ECH — What Is Encrypted Client Hello (ECH) and Does It Hide the Sites You Visit? — privacy — 2026-11-30 写 what-can-vpn-see 时发现，可与 dns-leak 互链
+- [en] ChatGPT Cloudflare verify you are human loop VPN — Stuck in a “Verify You Are Human” Loop on a VPN — troubleshooting — 2026-12-03 搜索 ChatGPT VPN 报错时发现，社区帖多

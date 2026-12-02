@@ -1,5 +1,18 @@
 # 发布记录与周报
 
+## 2026-12-03 · 每日发布（技巧）
+- 发布：chatgpt-vpn-errors（技巧 / aitips，中英各 1 篇）
+  - zh：/tips/chatgpt-vpn-errors/ 《开 VPN 用 ChatGPT 报错？异常活动提示怎么处理》，目标关键词“ChatGPT 异常活动”“开 VPN ChatGPT 报错”
+  - en：/en/tips/chatgpt-vpn-errors/ “ChatGPT Not Working With a VPN? Fixing Unusual Activity Errors”，目标关键词 “ChatGPT unusual activity VPN”、“ChatGPT not working with VPN”
+- 轮换依据：上一晚发的是资讯（google-search-ai-training-opt-out），且已补上顺延，今晚按轮换发技巧；下一晚发资讯
+- 选题依据：英文搜索结果中 OpenAI 社区、Bitdefender 社区有大量“开 VPN 后提示 unusual activity / Something went wrong”的求助帖，WebNots、SlashGear、PCGuide 等有专门排错页；中文结果有掘金、V2EX 相关帖。站内无重复关键词。报错含义与官方建议均出自 OpenAI 帮助中心两篇文章（WebFetch 直接读到全文，已列入 sources）；文中写明 OpenAI 只在支持的地区提供服务，提醒遵守服务条款和当地法规，不涉及绕过地区限制
+- 配图：lib-20261129-08.jpg（盾形光幕挡住像素风暴），已登记；图库剩 4 张未使用（01、02、03、06）
+- 去 AI 味：中文扫描“高”项仅 front matter faq/sources 误报；删去“第一”类措辞；英文破折号 0，改掉一处 not X but Y 句式，无绝对化用语
+- Hi快 相关只用 facts.md：约 18 个国家/地区、绿点标可用线路、按延迟和带宽自动匹配、默认智能模式可切全局、绑定邮箱 2 小时试用、价格以官网为准；affiliate: true
+- 站点维护：发布前 main 构建正常（20+20 篇）；发布后 21+21 篇，站内链接和 hreflang 正常
+- backlog：新增 2 条（AI 工具“所在地区不可用” zh；Cloudflare verify-human loop en）
+- 用量：WebSearch 2 次，WebFetch 2 次
+
 ## 2026-12-02 · 每日发布（资讯，补上顺延）
 - 发布：google-search-ai-training-opt-out（资讯 / ai，中英各 1 篇）
   - zh：/news/google-search-ai-training-opt-out/ 《Google 搜索记录可单独关闭 AI 训练：开关怎么用》，目标关键词“Google 搜索记录 AI 训练”“关闭 Google AI 训练”
