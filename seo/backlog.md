@@ -15,6 +15,7 @@
 - [zh] Google Lens 隐私 拍照搜索 — 用 Google Lens、拍照搜题会被保存吗？识图工具的隐私设置 — privacy — 2026-12-02 写 Google AI 训练开关时发现，可内链 google-search-ai-training-opt-out
 
 - [zh] Claude Gemini 开VPN 报错 地区不可用 — AI 工具提示“所在地区不可用”是怎么判断的 — aitips — 2026-12-03 写 chatgpt-vpn-errors 时发现，注意与本篇区分关键词
+- [zh] 身份证号泄露怎么办 — 身份证号泄露了怎么办？能做的防护和查询渠道 — privacy — 2026-12-04 写富士康数据泄露资讯时发现，可内链 foxconn-data-breach-whitearmor；只写通用防范，法律相关措辞审慎
 
 ## English
 - [en] best VPN for China travel checklist — China Travel Apps Checklist: What to Download Before You Go — travel
@@ -25,3 +26,4 @@
 - [en] Zoom VPN unstable connection — Zoom Says “Unstable Connection” on a VPN: What It Means — troubleshooting — 2026-11-29 社区帖较多（含 WARP 相关），注意与 vpn-video-call-lag 区分
 - [en] encrypted client hello ECH — What Is Encrypted Client Hello (ECH) and Does It Hide the Sites You Visit? — privacy — 2026-11-30 写 what-can-vpn-see 时发现，可与 dns-leak 互链
 - [en] ChatGPT Cloudflare verify you are human loop VPN — Stuck in a “Verify You Are Human” Loop on a VPN — troubleshooting — 2026-12-03 搜索 ChatGPT VPN 报错时发现，社区帖多
+- [en] data breach what to do phishing calls — Your Data Was in a Breach: What to Do in the First 48 Hours — privacy — 2026-12-04 写 Foxconn 资讯时发现，可内链 foxconn-data-breach-whitearmor

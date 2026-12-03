@@ -30,7 +30,7 @@
 | vpn-latency.jpg | （代码生成）青色点线波面在暗处起伏 | vpn-latency |
 | vpn-protocols.jpg | 三条质感不同的光轨延伸向消失点 | vpn-protocols |
 | lib-20261129-01.jpg | 深海暗蓝里，一串发光数据包沿海底光缆缓缓流动 | 未使用 |
-| lib-20261129-02.jpg | 线框钥匙悬浮在一排抽象门锁上方，投下冷光 | 未使用 |
+| lib-20261129-02.jpg | 线框钥匙悬浮在一排抽象门锁上方，投下冷光 | foxconn-data-breach-whitearmor |
 | lib-20261129-03.jpg | 俯视夜间城市立交，车流光轨化作数据流，一条暖色路线被标亮 | 未使用 |
 | lib-20261129-04.jpg | 半透明 AI 芯片剖面，内部神经网络像星座一样闪烁（紫蓝） | google-search-ai-training-opt-out |
 | lib-20261129-05.jpg | 雾中雷达屏，扫描光束扫出几个暖橙色信号点 | what-can-vpn-see |

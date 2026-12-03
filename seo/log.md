@@ -1,5 +1,19 @@
 # 发布记录与周报
 
+## 2026-12-04 · 每日发布（资讯）
+- 发布：foxconn-data-breach-whitearmor（资讯 / security，中英各 1 篇）
+  - zh：/news/foxconn-data-breach-whitearmor/ 《富士康确认服务器遭入侵：求职者信息可能外泄》，目标关键词“富士康数据泄露”“富士康 黑客”
+  - en：/en/news/foxconn-data-breach-whitearmor/ “Foxconn Breach: What WhiteArmor Claims and What's Confirmed”，目标关键词 “Foxconn data breach”、“WhiteArmor ransomware”
+- 轮换依据：上一晚发的是技巧（chatgpt-vpn-errors），今晚按轮换发资讯；下一晚发指南
+- 核实：WebSearch standard 只返回标题，改 extended 找到候选；WebFetch 直接读到 Cyber Security News 12-03 原文全文（Guru Baran），文中事实全部出自该篇（其转引 India Today、Comparitech）。黑客声称的数据量均标明“富士康未核实”，12-19 公开期限写明是团伙单方面期限，未确认是否支付赎金；未对当事方下结论。cisoseries.com 周报 WebFetch 报 client_error，未使用
+- 选题依据：48 小时内、富士康已确认；声称泄露的 20 万余条求职者记录含中国居民身份证号，对中文读者有直接影响；正文给出防诈骗的可操作步骤，并说明 VPN 对此类泄露无作用。站内无重复关键词
+- 配图：lib-20261129-02.jpg（线框钥匙悬浮在门锁上方），已登记；图库剩 3 张未使用（01、03、06）
+- 去 AI 味：中文扫描“高”项仅 front matter faq/sources 误报（两处“空转句引出列表”已改）；“最多”改写；英文破折号 0、无 not X but Y、无绝对化用语；英文标题压到 65 字符内
+- 未涉及 Hi快，无 /go/ 链接
+- 站点维护：发布前 main 构建正常（21+21 篇）；发布后 22+22 篇，站内链接均可达
+- backlog：新增 2 条（身份证号泄露怎么办 zh；数据泄露后 48 小时 en）
+- 用量：WebSearch 3 次，WebFetch 3 次
+
 ## 2026-12-03 · 每日发布（技巧）
 - 发布：chatgpt-vpn-errors（技巧 / aitips，中英各 1 篇）
   - zh：/tips/chatgpt-vpn-errors/ 《开 VPN 用 ChatGPT 报错？异常活动提示怎么处理》，目标关键词“ChatGPT 异常活动”“开 VPN ChatGPT 报错”
