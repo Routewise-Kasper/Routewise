@@ -1,5 +1,18 @@
 # 发布记录与周报
 
+## 2026-12-05 · 每日发布（指南）
+- 发布：no-logs-vpn-meaning（指南 / privacy，中英各 1 篇）
+  - zh：/guides/no-logs-vpn-meaning/ 《无日志 VPN 是什么意思？到底不记录哪些数据》，目标关键词“无日志 VPN 是什么意思”“VPN 连接日志”
+  - en：/en/guides/no-logs-vpn-meaning/ “What Does No-Logs VPN Mean? What Providers Still Keep”，目标关键词 “no-logs VPN meaning”、“no-logs vs zero-logs”
+- 轮换依据：上一晚发的是资讯（foxconn-data-breach-whitearmor），无资讯顺延记录，今晚按轮换发指南；下一晚发资讯
+- 选题依据：backlog 中文“无日志是什么意思”；中文搜索结果被各家 VPN 的“无日志”功能页占满，缺少中立讲解；英文结果里 TechRadar、Tom's Guide 等有专门的 no-logs vs zero-logs 对比页，需求明确。与 what-can-vpn-see 区分：那篇讲服务商技术上能看到什么，本篇讲“无日志”承诺的范围（四类数据）、为什么要留记录、审计/内存服务器/透明度报告各能证明什么、政策措辞陷阱。概念参考 TechRadar “The difference between no-logs and zero-logs VPNs” 原文（WebFetch 读到全文），文中未引用具体数字，未点名评价任何厂商
+- 配图：lib-20261204-01.jpg（冰晶多面体内封一粒暖色光点），已登记；图库剩 10 张未使用
+- 去 AI 味：中文扫描“高”项仅剩 front matter faq 误报（提示性冒号、空转句引列表、相邻句同款已逐条改），加粗从 22 处减到 8 处，删去“最”字；英文破折号 0、无 not X but Y、无 best/never/most 等绝对化用语；英文 1800 词左右，中文约 3600 字
+- Hi快 相关只用 facts.md：首次打开自动生成账号、无需注册即可购买、绑定邮箱后邮箱即账号并有 2 小时试用、默认智能模式国内直连、App 内在线客服、价格以官网为准；facts.md 无日志政策信息，文中未写 Hi快 记录或不记录什么；affiliate: true
+- 站点维护：发布前 main 构建正常（22+22 篇）；发布后 23+23 篇，站内链接均可达，hreflang 正常。英文站无 free-vs-paid-vpn，英文版改链到 free-vpn-extension-ai-prompts
+- backlog：移出已发选题，新增 2 条（VPN 审计报告怎么看 zh；RAM-only VPN servers en）
+- 用量：WebSearch 2 次，WebFetch 1 次
+
 ## 2026-12-04 · 每日发布（资讯）
 - 发布：foxconn-data-breach-whitearmor（资讯 / security，中英各 1 篇）
   - zh：/news/foxconn-data-breach-whitearmor/ 《富士康确认服务器遭入侵：求职者信息可能外泄》，目标关键词“富士康数据泄露”“富士康 黑客”

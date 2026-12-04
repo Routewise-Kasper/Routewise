@@ -11,11 +11,12 @@
 
 - [zh] 上行带宽 上传速度慢 — 上传速度为什么比下载慢？上行带宽对视频会议和直播的影响 — basics — 2026-11-29 写视频通话技巧时发现，可内链 vpn-video-call-lag
 
-- [zh] VPN 日志 无日志是什么意思 — “无日志 VPN”到底不记录什么？连接日志和活动日志 — privacy — 2026-11-30 写 what-can-vpn-see 时发现，可内链；注意不点名评价具体厂商
 - [zh] Google Lens 隐私 拍照搜索 — 用 Google Lens、拍照搜题会被保存吗？识图工具的隐私设置 — privacy — 2026-12-02 写 Google AI 训练开关时发现，可内链 google-search-ai-training-opt-out
 
 - [zh] Claude Gemini 开VPN 报错 地区不可用 — AI 工具提示“所在地区不可用”是怎么判断的 — aitips — 2026-12-03 写 chatgpt-vpn-errors 时发现，注意与本篇区分关键词
 - [zh] 身份证号泄露怎么办 — 身份证号泄露了怎么办？能做的防护和查询渠道 — privacy — 2026-12-04 写富士康数据泄露资讯时发现，可内链 foxconn-data-breach-whitearmor；只写通用防范，法律相关措辞审慎
+
+- [zh] VPN 透明度报告 审计报告怎么看 — VPN 审计报告怎么看？范围、日期和结论 — privacy — 2026-12-05 写 no-logs-vpn-meaning 时发现，可内链；不点名评价厂商
 
 ## English
 - [en] best VPN for China travel checklist — China Travel Apps Checklist: What to Download Before You Go — travel
@@ -27,3 +28,4 @@
 - [en] encrypted client hello ECH — What Is Encrypted Client Hello (ECH) and Does It Hide the Sites You Visit? — privacy — 2026-11-30 写 what-can-vpn-see 时发现，可与 dns-leak 互链
 - [en] ChatGPT Cloudflare verify you are human loop VPN — Stuck in a “Verify You Are Human” Loop on a VPN — troubleshooting — 2026-12-03 搜索 ChatGPT VPN 报错时发现，社区帖多
 - [en] data breach what to do phishing calls — Your Data Was in a Breach: What to Do in the First 48 Hours — privacy — 2026-12-04 写 Foxconn 资讯时发现，可内链 foxconn-data-breach-whitearmor
+- [en] RAM-only VPN servers — What Are RAM-Only VPN Servers and What Do They Protect? — privacy — 2026-12-05 搜 no-logs vs zero-logs 时发现，可内链 no-logs-vpn-meaning
