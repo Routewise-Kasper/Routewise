@@ -18,6 +18,8 @@
 
 - [zh] VPN 透明度报告 审计报告怎么看 — VPN 审计报告怎么看？范围、日期和结论 — privacy — 2026-12-05 写 no-logs-vpn-meaning 时发现，可内链；不点名评价厂商
 
+- [zh] 冒充客服 钓鱼短信 怎么识别 — 收到“客服退款”短信怎么辨真假？冒充平台诈骗的识别方法 — privacy — 2026-12-06 写 DoorDash 泄露资讯时发现，可内链 doordash-ai-data-breach、foxconn-data-breach-whitearmor
+
 ## English
 - [en] best VPN for China travel checklist — China Travel Apps Checklist: What to Download Before You Go — travel
 - [en] eSIM vs roaming China — eSIM vs Roaming vs Local SIM for a China Trip — travel
@@ -29,3 +31,4 @@
 - [en] ChatGPT Cloudflare verify you are human loop VPN — Stuck in a “Verify You Are Human” Loop on a VPN — troubleshooting — 2026-12-03 搜索 ChatGPT VPN 报错时发现，社区帖多
 - [en] data breach what to do phishing calls — Your Data Was in a Breach: What to Do in the First 48 Hours — privacy — 2026-12-04 写 Foxconn 资讯时发现，可内链 foxconn-data-breach-whitearmor
 - [en] RAM-only VPN servers — What Are RAM-Only VPN Servers and What Do They Protect? — privacy — 2026-12-05 搜 no-logs vs zero-logs 时发现，可内链 no-logs-vpn-meaning
+- [en] AI-powered cyberattack what it means for consumers — What "AI-Powered Cyberattack" Means for Your Accounts — privacy — 2026-12-06 写 DoorDash 资讯时发现，可内链 doordash-ai-data-breach；只写已报道事实

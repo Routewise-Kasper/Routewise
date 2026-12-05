@@ -1,5 +1,19 @@
 # 发布记录与周报
 
+## 2026-12-06 · 每日发布（资讯）
+- 发布：doordash-ai-data-breach（资讯 / security，中英各 1 篇）
+  - zh：/news/doordash-ai-data-breach/ 《DoorDash 确认遭 AI 工具入侵：用户联系信息外泄》，目标关键词“DoorDash 数据泄露”“AI 网络攻击”
+  - en：/en/news/doordash-ai-data-breach/ “DoorDash Data Breach: Attackers Used AI Tools to Reach User Data”，目标关键词 “DoorDash data breach”、“AI-powered cyberattack”
+- 轮换依据：上一晚发的是指南（no-logs-vpn-meaning），无资讯顺延记录，今晚按轮换发资讯；下一晚发技巧
+- 核实：WebSearch standard 只返回旧聚合页，改 extended 找到候选（12-04 多家报道）。WebFetch 读到 Help Net Security（12-04，Sinisa Markovic）和 SecurityWeek（12-04，Ionut Arghire）全文，文中事实均出自这两篇：访问时间 10-22 至 11-25、四国用户、Wolt/Deliveroo 未受影响、未泄露项目、DoorDash 原话。受影响人数、攻击者、AI 具体手法均未公开，文中写明；欧盟委员会、意大利/瑞士预警、加拿大 NEXCOL 只按报道转述，注明彼此未被证实有关联。zerohour.day 报 client_error、BleepingComputer 报 SERVER_ERROR，未使用
+- 选题依据：48 小时内、当事方已确认；公司官方把入侵手段写成“AI 工具”，与站内 AI/安全系列相关；正文给出防钓鱼的可操作步骤，并说明 VPN 对服务器端泄露无作用。站内无重复关键词（与 foxconn-data-breach-whitearmor 区分：不同事件、不同关键词）
+- 配图：lib-20261204-03.jpg（电路迷宫中一条琥珀色细线穿出出口），已登记；图库剩 9 张未使用
+- 去 AI 味：中文扫描“高”项仅剩 front matter faq/sources 误报（“具体可以这样做：”空转引导句已删），顿号罗列压缩 3 处，加粗从 6 处减到 2 处，删去两处“最”；删掉一句无来源的“过去很少见”判断。英文正文破折号 0、无 not X but Y、去掉 never，无绝对化用语；中文约 1300 字，英文约 740 词
+- 未涉及 Hi快，无 /go/ 链接
+- 站点维护：发布前 main 构建正常（23+23 篇）；发布后 24+24 篇，站内链接均可达，hreflang 正常
+- backlog：新增 2 条（冒充客服钓鱼短信识别 zh；AI-powered cyberattacks for consumers en）
+- 用量：WebSearch 3 次，WebFetch 4 次
+
 ## 2026-12-05 · 每日发布（指南）
 - 发布：no-logs-vpn-meaning（指南 / privacy，中英各 1 篇）
   - zh：/guides/no-logs-vpn-meaning/ 《无日志 VPN 是什么意思？到底不记录哪些数据》，目标关键词“无日志 VPN 是什么意思”“VPN 连接日志”
