@@ -2,6 +2,7 @@
 title: "Smart Mode vs. Global Mode: Split Tunneling Explained"
 description: Smart mode sends only the traffic that needs a VPN through it; global mode sends everything. When to use each, the trade-offs, and common myths.
 date: 2026-11-24
+updated: 2026-12-07
 section: guides
 image: /images/smart-vs-global.jpg
 category: basics
@@ -59,4 +60,4 @@ Apps name these differently, for example "rule / global", "split / full tunnel" 
 
 **"I have to reconnect after switching."** Most apps apply the change instantly; a few need a quick reconnect.
 
-If a site still won't load after switching modes, work through our [VPN troubleshooting checklist](/en/guides/vpn-troubleshooting/).
+Switching modes is also a handy test when a site acts up on a VPN, such as [ChatGPT showing unusual activity errors](/en/tips/chatgpt-vpn-errors/) or a [Cloudflare "Verify you are human" loop](/en/tips/cloudflare-verify-human-loop/). If a site still won't load after switching modes, work through our [VPN troubleshooting checklist](/en/guides/vpn-troubleshooting/).

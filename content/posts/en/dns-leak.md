@@ -2,6 +2,7 @@
 title: "What Is a DNS Leak? Why Sites May Still Know Where You Are"
 description: DNS is the internet's phone book. If lookups skip the VPN tunnel, your provider can still see every site you visit. How leaks happen, a two-minute self-test, and the WebRTC and IPv6 leaks people miss.
 date: 2026-11-21
+updated: 2026-12-07
 section: guides
 category: privacy
 key: dns-leak
@@ -55,7 +56,7 @@ Close other apps that use the network and test two or three times. One odd resul
 
 ## Fixing a leak
 
-Start with the VPN app's own "DNS protection," "leak protection" or "kill switch" settings. Then remove any manual DNS settings on your device or router and test again. Turn off your browser's secure DNS while using the VPN, or set it to follow the system. Handle WebRTC and IPv6 as above. If it still leaks, contact the provider's support with screenshots of your test results.
+Start with the VPN app's own "DNS protection," "leak protection" or "kill switch" settings. Then remove any manual DNS settings on your device or router and test again. Turn off your browser's secure DNS while using the VPN, or set it to follow the system. Handle WebRTC and IPv6 as above. If you use split tunneling or a smart mode, sites routed outside the tunnel use your local DNS by design, so seeing your ISP's resolver isn't automatically a leak; switch to global mode and test again to compare (see [smart mode vs global mode](/en/guides/smart-vs-global-mode/)). If it still leaks, contact the provider's support with screenshots of your test results. Once DNS goes through the tunnel, the provider handles those lookups instead; [can your VPN see your browsing history](/en/guides/what-can-vpn-see/) covers what that means.
 
 ## Why it's worth the two minutes
 

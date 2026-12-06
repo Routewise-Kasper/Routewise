@@ -1,5 +1,23 @@
 # 发布记录与周报
 
+## 2026-12-07 · 每日发布（技巧）+ 月度全站体检
+- 发布：cloudflare-verify-human-loop（技巧 / nettips，中英各 1 篇）
+  - zh：/tips/cloudflare-verify-human-loop/ 《Cloudflare 人机验证一直循环？开 VPN 时这样排查》，目标关键词“Cloudflare 人机验证 一直循环”“开 VPN 人机验证”
+  - en：/en/tips/cloudflare-verify-human-loop/ “Cloudflare "Verify You Are Human" Loop on a VPN: How to Fix It”，目标关键词 “Cloudflare verify you are human loop”、“Cloudflare challenge VPN”
+- 轮换依据：上一晚发的是资讯（doordash-ai-data-breach），无资讯顺延记录，今晚按轮换发技巧；下一晚发资讯
+- 选题依据：backlog 英文“Verify You Are Human loop on a VPN”；英文结果有 Mozilla 支持论坛多条求助帖、Alphr 等排错页，中文结果有 Cloudflare 社区“驗證頁面無限循環”帖和多篇繁中排错文，但前排多为指纹浏览器、代理厂商的“绕过”类文章，缺少面向普通用户的正规排查。文中原因与建议均出自 Cloudflare 开发者文档两篇排错页（WebFetch 读到全文，已列入 sources）；明确不讲绕过，网站规则拦截时建议带 Ray ID 联系网站。与 chatgpt-vpn-errors 区分：那篇讲 OpenAI 的异常活动报错，本篇讲 Cloudflare 挑战页，已互相内链
+- 配图：lib-20261204-07.jpg（深蓝烟雾中一排拨动开关，中间一个亮起暖光），已登记；图库剩 8 张未使用
+- 去 AI 味：中文扫描“高”项仅 front matter faq/sources 误报；删去一句无依据的“很多人遇到的就是这种情况”，“多半不在你这边”改为“可能”；英文破折号 0、去掉 never、无 not X but Y、无绝对化用语；英文 description 压到 154 字符。中文约 1650 字，英文约 940 词
+- Hi快 相关只用 facts.md：约 18 个国家/地区、绿点标可用线路、按延迟和带宽自动匹配、默认智能模式可切全局、绑定邮箱 2 小时试用、价格以官网为准；affiliate: true
+- 月度全站体检（本月第一个周一）：构建产物 64 个 HTML、sitemap 62 条 URL、robots 正常；全站 JSON-LD 均可解析（Article/BreadcrumbList/FAQPage）；hreflang 双向互指全部正确；站内链接全部可达。仅 /en/guides/china-travel-internet/ 与 /guides/free-vs-paid-vpn/ 是单语言文章，没有 hreflang 标签（属构建脚本行为，按规定不改 build.mjs，供运营参考）
+- 修订旧文 3 个主题（加 updated: 2026-12-07）：
+  - how-to-choose-vpn（中英）：结尾“我们自己在用的 / What we use”有编造使用经历之嫌，改为中性的“关于 Hi快VPN”；英文小标题去掉 not X but Y 句式；客服一节的“退款规则”改为“账单和账号规则”（facts.md 禁止提退款政策，避免与产品推荐相邻产生歧义）；隐私政策一节补链 no-logs-vpn-meaning、what-can-vpn-see
+  - dns-leak（中英）：原来只有 1 条站内链接，补充“智能模式下直连网站走本地 DNS 不一定是泄漏，可切全局对照”并链 smart-vs-global-mode，补链 what-can-vpn-see
+  - smart-vs-global-mode（英）：原来只有 1 条站内链接，补链 chatgpt-vpn-errors、cloudflare-verify-human-loop（中文版 11-26 已修订，未动）
+- 站点维护：发布前 main 构建正常（24+24 篇）；发布后 25+25 篇
+- backlog：移出已发选题，新增 2 条（广告拦截导致网页打不开 zh；Cloudflare Ray ID en）
+- 用量：WebSearch 3 次，WebFetch 2 次
+
 ## 2026-12-06 · 每日发布（资讯）
 - 发布：doordash-ai-data-breach（资讯 / security，中英各 1 篇）
   - zh：/news/doordash-ai-data-breach/ 《DoorDash 确认遭 AI 工具入侵：用户联系信息外泄》，目标关键词“DoorDash 数据泄露”“AI 网络攻击”

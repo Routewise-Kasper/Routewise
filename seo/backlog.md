@@ -19,6 +19,7 @@
 - [zh] VPN 透明度报告 审计报告怎么看 — VPN 审计报告怎么看？范围、日期和结论 — privacy — 2026-12-05 写 no-logs-vpn-meaning 时发现，可内链；不点名评价厂商
 
 - [zh] 冒充客服 钓鱼短信 怎么识别 — 收到“客服退款”短信怎么辨真假？冒充平台诈骗的识别方法 — privacy — 2026-12-06 写 DoorDash 泄露资讯时发现，可内链 doordash-ai-data-breach、foxconn-data-breach-whitearmor
+- [zh] 广告拦截插件 网页打不开 白名单 — 装了广告拦截后网页打不开、验证码不显示怎么办 — nettips — 2026-12-07 写 Cloudflare 验证循环时发现，可内链 cloudflare-verify-human-loop
 
 ## English
 - [en] best VPN for China travel checklist — China Travel Apps Checklist: What to Download Before You Go — travel
@@ -28,7 +29,7 @@
 - [en] split tunneling iPhone Android — How to Use Split Tunneling on iPhone and Android — howto
 - [en] Zoom VPN unstable connection — Zoom Says “Unstable Connection” on a VPN: What It Means — troubleshooting — 2026-11-29 社区帖较多（含 WARP 相关），注意与 vpn-video-call-lag 区分
 - [en] encrypted client hello ECH — What Is Encrypted Client Hello (ECH) and Does It Hide the Sites You Visit? — privacy — 2026-11-30 写 what-can-vpn-see 时发现，可与 dns-leak 互链
-- [en] ChatGPT Cloudflare verify you are human loop VPN — Stuck in a “Verify You Are Human” Loop on a VPN — troubleshooting — 2026-12-03 搜索 ChatGPT VPN 报错时发现，社区帖多
 - [en] data breach what to do phishing calls — Your Data Was in a Breach: What to Do in the First 48 Hours — privacy — 2026-12-04 写 Foxconn 资讯时发现，可内链 foxconn-data-breach-whitearmor
 - [en] RAM-only VPN servers — What Are RAM-Only VPN Servers and What Do They Protect? — privacy — 2026-12-05 搜 no-logs vs zero-logs 时发现，可内链 no-logs-vpn-meaning
 - [en] AI-powered cyberattack what it means for consumers — What "AI-Powered Cyberattack" Means for Your Accounts — privacy — 2026-12-06 写 DoorDash 资讯时发现，可内链 doordash-ai-data-breach；只写已报道事实
+- [en] what is a Cloudflare Ray ID — What Is a Cloudflare Ray ID and When Should You Send It? — nettips — 2026-12-07 写 Cloudflare 验证循环时发现，可内链 cloudflare-verify-human-loop；只写官方文档内容
