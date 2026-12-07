@@ -1,5 +1,19 @@
 # 发布记录与周报
 
+## 2026-12-08 · 每日发布（资讯）
+- 发布：teamviewer-critical-flaw-tv-2026-1017（资讯 / security，中英各 1 篇）
+  - zh：/news/teamviewer-critical-flaw-tv-2026-1017/ 《TeamViewer 高危漏洞：哪些版本要马上更新》，目标关键词“TeamViewer 漏洞”“TeamViewer 更新”
+  - en：/en/news/teamviewer-critical-flaw-tv-2026-1017/ “TeamViewer Critical Vulnerability: Which Versions to Update Now”，目标关键词 “TeamViewer vulnerability”、“CVE-2026-125690”
+- 轮换依据：上一晚发的是技巧（cloudflare-verify-human-loop），无资讯顺延记录，今晚按轮换发资讯；下一晚发指南
+- 核实：WebSearch standard 返回的候选（Woolworths 1400 万用户泄露）发布于 12-04，超出 48 小时，未用；改 extended 找到 TeamViewer 12-07 公告。WebFetch 读到 TeamViewer 官方安全公告 TV-2026-1017 全文（12-07）和 The CyberSec Guru（12-07）全文，文中事实均出自这两篇：CVSS 10.0 及向量、受影响/不受影响产品、各平台修复版本、服务器端临时措施、公告建议、未发现被利用。报告日期 12-04 和“未进 CISA KEV 目录”只出自 The CyberSec Guru，文中注明出处。Neowin WebFetch 报 client_error，未使用
+- 选题依据：48 小时内、厂商已正式公告；个人用户常装 TeamViewer 帮家人远程看电脑，修复版本号和“暂时停用”的建议可直接照做。站内无重复关键词
+- 配图：lib-20261204-02.jpg（极光雪原通信塔与信号波纹），已登记；图库剩 6 张未使用
+- 去 AI 味：中文扫描“高”项仅 front matter faq/sources 误报；加粗从 5 处减到 2 处，删去 4 处“最”字（“最高分”为 CVSS 事实保留）；“帮助→关于”路径加“一般”。英文破折号 0、无 not X but Y、无绝对化用语；description 压到 158 字符。中文约 1500 字，英文约 745 词
+- 未涉及 Hi快，无 /go/ 链接
+- 站点维护：发布前 main 构建正常（25+25 篇）；英文 sources 标题含冒号导致 YAML 报错，已加引号修复；发布后 26+26 篇，hreflang 正常
+- backlog：新增 2 条（远程控制软件安全设置 zh；remote access scam en）
+- 用量：WebSearch 4 次，WebFetch 4 次
+
 ## 2026-12-07 · 每日发布（技巧）+ 月度全站体检
 - 发布：cloudflare-verify-human-loop（技巧 / nettips，中英各 1 篇）
   - zh：/tips/cloudflare-verify-human-loop/ 《Cloudflare 人机验证一直循环？开 VPN 时这样排查》，目标关键词“Cloudflare 人机验证 一直循环”“开 VPN 人机验证”
