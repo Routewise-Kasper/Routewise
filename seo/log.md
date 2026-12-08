@@ -1,5 +1,18 @@
 # 发布记录与周报
 
+## 2026-12-09 · 每日发布（指南）
+- 发布：remote-access-safety（指南 / privacy，中英各 1 篇）
+  - zh：/guides/remote-access-safety/ 《远程控制软件怎么设置才安全？防骗与补救指南》，目标关键词“远程控制软件 安全设置”“远程控制 诈骗”
+  - en：/en/guides/remote-access-safety/ “Remote Access Software Safety: Settings, Scams and Recovery”，目标关键词 “remote access scam what to do”、“gave scammer remote access to computer”
+- 轮换依据：上一晚发的是资讯（teamviewer-critical-flaw-tv-2026-1017），无资讯顺延记录，今晚按轮换发指南；下一晚发资讯
+- 选题依据：合并 backlog 中文“远程控制软件安全设置”和英文“remote access scam what to do”两条（同一主题）；英文结果有 Aura、hacked.com、TalkTalk、维多利亚州警方等多家“被远程控制后怎么办”页面和 Microsoft Q&A 求助帖，中文结果多为各远控厂商自家设置页和对比帖，缺少从原理讲到补救的完整说明。承接 TeamViewer 漏洞资讯。文中事实出自三处（WebFetch 读到全文）：TeamViewer 中文社区“固定密码的风险和无人值守访问安全替代方案”（固定密码三点风险、轻松访问、连接双因素认证）；Victoria Police “Remote access scams”（诈骗套路与补救步骤）；Microsoft 支持页 “Protect yourself from tech support scams”（微软不主动来电、提示不含电话、不要求加密货币/礼品卡、已被骗后的处理）。其他远控软件只写“有类似思路的选项，以设置页为准”，未点名评价任何厂商；报警渠道写“以当地公安机关说明为准”
+- 配图：lib-20261129-01.jpg（深海光缆上流动的数据包），已登记；图库剩 6 张未使用
+- 去 AI 味：中文扫描“高”项仅 front matter faq 误报（两处冒号引列表已改为句号），加粗从 18 处减到 0，删去 2 处“最”（“最高的 10 分”改“满分 10 分”），结尾三连改为一句。英文破折号 0、无 not X but Y；转述微软原文的 never 改为 don't/won't，结尾三连排比删掉。中文约 3350 字，英文约 1950 词
+- 未涉及 Hi快，无 /go/ 链接；站内链接 teamviewer、patch-tuesday、doordash、foxconn、public-wifi-safety（中英均可达）
+- 站点维护：发布前 main 构建正常（26+26 篇）；发布后 27+27 篇，hreflang 正常。public-wifi-safety 在 tips 版块，初稿误写为 /guides/，构建后检查发现已改正
+- backlog：移出已发 2 条，新增 2 条（屏幕共享退款诈骗 zh；TeamViewer 连接双因素认证 en）
+- 用量：WebSearch 3 次，WebFetch 3 次
+
 ## 2026-12-08 · 每日发布（资讯）
 - 发布：teamviewer-critical-flaw-tv-2026-1017（资讯 / security，中英各 1 篇）
   - zh：/news/teamviewer-critical-flaw-tv-2026-1017/ 《TeamViewer 高危漏洞：哪些版本要马上更新》，目标关键词“TeamViewer 漏洞”“TeamViewer 更新”

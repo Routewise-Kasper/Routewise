@@ -20,7 +20,7 @@
 
 - [zh] 冒充客服 钓鱼短信 怎么识别 — 收到“客服退款”短信怎么辨真假？冒充平台诈骗的识别方法 — privacy — 2026-12-06 写 DoorDash 泄露资讯时发现，可内链 doordash-ai-data-breach、foxconn-data-breach-whitearmor
 - [zh] 广告拦截插件 网页打不开 白名单 — 装了广告拦截后网页打不开、验证码不显示怎么办 — nettips — 2026-12-07 写 Cloudflare 验证循环时发现，可内链 cloudflare-verify-human-loop
-- [zh] 远程控制软件 安全设置 — 远程控制软件怎么设置更安全？帮家人远程看电脑的注意事项 — privacy — 2026-12-08 写 TeamViewer 漏洞资讯时发现，可内链 teamviewer-critical-flaw-tv-2026-1017；不点名评价厂商
+- [zh] 退款诈骗 屏幕共享 — 客服让你开屏幕共享“办退款”？会议软件共享屏幕的风险 — privacy — 2026-12-09 写 remote-access-safety 时发现，可内链；只写通用防范
 
 ## English
 - [en] best VPN for China travel checklist — China Travel Apps Checklist: What to Download Before You Go — travel
@@ -34,4 +34,4 @@
 - [en] RAM-only VPN servers — What Are RAM-Only VPN Servers and What Do They Protect? — privacy — 2026-12-05 搜 no-logs vs zero-logs 时发现，可内链 no-logs-vpn-meaning
 - [en] AI-powered cyberattack what it means for consumers — What "AI-Powered Cyberattack" Means for Your Accounts — privacy — 2026-12-06 写 DoorDash 资讯时发现，可内链 doordash-ai-data-breach；只写已报道事实
 - [en] what is a Cloudflare Ray ID — What Is a Cloudflare Ray ID and When Should You Send It? — nettips — 2026-12-07 写 Cloudflare 验证循环时发现，可内链 cloudflare-verify-human-loop；只写官方文档内容
-- [en] remote access scam what to do — Gave a Scammer Remote Access? What to Do Right Away — privacy — 2026-12-08 写 TeamViewer 资讯时发现，可内链 teamviewer-critical-flaw-tv-2026-1017、doordash-ai-data-breach
+- [en] TeamViewer two-factor authentication for connections — How to Require Approval Before Anyone Connects to Your PC — howto — 2026-12-09 写 remote-access-safety 时发现，可内链；只写官方文档内容

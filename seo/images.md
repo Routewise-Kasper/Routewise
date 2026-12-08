@@ -29,7 +29,7 @@
 | vpn-extension-ai-prompts.jpg | 模糊的聊天气泡从浏览器窗口涌出，汇入一束光 | free-vpn-extension-ai-prompts |
 | vpn-latency.jpg | （代码生成）青色点线波面在暗处起伏 | vpn-latency |
 | vpn-protocols.jpg | 三条质感不同的光轨延伸向消失点 | vpn-protocols |
-| lib-20261129-01.jpg | 深海暗蓝里，一串发光数据包沿海底光缆缓缓流动 | 未使用 |
+| lib-20261129-01.jpg | 深海暗蓝里，一串发光数据包沿海底光缆缓缓流动 | remote-access-safety |
 | lib-20261129-02.jpg | 线框钥匙悬浮在一排抽象门锁上方，投下冷光 | foxconn-data-breach-whitearmor |
 | lib-20261129-03.jpg | 俯视夜间城市立交，车流光轨化作数据流，一条暖色路线被标亮 | 未使用 |
 | lib-20261129-04.jpg | 半透明 AI 芯片剖面，内部神经网络像星座一样闪烁（紫蓝） | google-search-ai-training-opt-out |
