@@ -22,6 +22,8 @@
 - [zh] 广告拦截插件 网页打不开 白名单 — 装了广告拦截后网页打不开、验证码不显示怎么办 — nettips — 2026-12-07 写 Cloudflare 验证循环时发现，可内链 cloudflare-verify-human-loop
 - [zh] 退款诈骗 屏幕共享 — 客服让你开屏幕共享“办退款”？会议软件共享屏幕的风险 — privacy — 2026-12-09 写 remote-access-safety 时发现，可内链；只写通用防范
 
+- [zh] Windows 更新失败 怎么办 — Windows 更新装不上、卡住或反复回滚怎么排查 — troubleshooting — 2026-12-10 写 12 月补丁星期二资讯时发现，可内链 patch-tuesday-december-2026
+
 ## English
 - [en] best VPN for China travel checklist — China Travel Apps Checklist: What to Download Before You Go — travel
 - [en] eSIM vs roaming China — eSIM vs Roaming vs Local SIM for a China Trip — travel
@@ -35,3 +37,4 @@
 - [en] AI-powered cyberattack what it means for consumers — What "AI-Powered Cyberattack" Means for Your Accounts — privacy — 2026-12-06 写 DoorDash 资讯时发现，可内链 doordash-ai-data-breach；只写已报道事实
 - [en] what is a Cloudflare Ray ID — What Is a Cloudflare Ray ID and When Should You Send It? — nettips — 2026-12-07 写 Cloudflare 验证循环时发现，可内链 cloudflare-verify-human-loop；只写官方文档内容
 - [en] TeamViewer two-factor authentication for connections — How to Require Approval Before Anyone Connects to Your PC — howto — 2026-12-09 写 remote-access-safety 时发现，可内链；只写官方文档内容
+- [en] Windows lock screen security settings — How to Lock Down Your Windows Lock Screen (Narrator, Sign-in Options) — howto — 2026-12-10 写 December Patch Tuesday 时发现，可内链 patch-tuesday-december-2026；只写官方设置项

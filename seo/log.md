@@ -1,5 +1,19 @@
 # 发布记录与周报
 
+## 2026-12-10 · 每日发布（资讯）
+- 发布：patch-tuesday-december-2026（资讯 / security，中英各 1 篇）
+  - zh：/news/patch-tuesday-december-2026/ 《微软 12 月补丁星期二：修复 1300 多个漏洞》，目标关键词“微软 12 月补丁”“补丁星期二 12 月”
+  - en：/en/news/patch-tuesday-december-2026/ “December 2026 Patch Tuesday: 1,300+ Fixes, Exchange Still Open”，目标关键词 “December 2026 Patch Tuesday”、“Exchange zero-day CVE-2026-145693”
+- 轮换依据：上一晚发的是指南（remote-access-safety），无资讯顺延记录，今晚按轮换发资讯；下一晚发技巧
+- 核实：WebSearch extended 找到 12-08 微软例行更新的多家报道。WebFetch 读到 SecurityWeek（12-08，Eduard Kovacs）和 Ivanti 官方博客（12-08 更新）全文，文中事实均出自这两篇：各产品漏洞数、严重/重要分级、两个已公开漏洞（讲述人、Entra Connect）、Exchange CVE-2026-145693 未修复及缓解措施、Azure API Management 已修复且被利用、Chrome 158。两家总数不同（1329 / 1326），文中按出处分别写明并在 FAQ 解释口径。BleepingComputer（报 1541 个、四个零日）WebFetch 两次 SERVER_ERROR，其数字未使用；Azure 补丁时间两家说法不一（mid-November / 12-03），文中只写“例行更新之前已发布”
+- 选题依据：48 小时内、厂商官方发布；站内已有 11 月补丁（VPN 组件）资讯，本篇关键词为 12 月整体更新与 Exchange 零日，不重复。正文给出个人用户三步操作和管理员优先顺序
+- 配图：lib-20261209-05.jpg（冰封湖面冰裂纹透出青光），已登记；图库剩 13 张未使用
+- 去 AI 味：中文扫描“高”项仅 front matter faq/sources 误报（两处冒号引列表已改为句号）；加粗 0，无“最”字。英文破折号 0（仅 sources 标题）、无 not X but Y、无绝对化用语；description 149 字符。中文约 1470 字，英文约 740 词
+- 未涉及 Hi快，无 /go/ 链接；站内链接 teamviewer-critical-flaw-tv-2026-1017、remote-access-safety、patch-tuesday-vpn-nov-2026（中英均可达）
+- 站点维护：发布前 main 构建正常（27+27 篇）；发布后 28+28 篇，hreflang 正常
+- backlog：新增 2 条（Windows 更新失败排查 zh；Windows 锁屏安全设置 en）
+- 用量：WebSearch 2 次，WebFetch 4 次（含 BleepingComputer 失败 1 次、重试被拒 1 次）
+
 ## 2026-12-09 · 每日发布（指南）
 - 发布：remote-access-safety（指南 / privacy，中英各 1 篇）
   - zh：/guides/remote-access-safety/ 《远程控制软件怎么设置才安全？防骗与补救指南》，目标关键词“远程控制软件 安全设置”“远程控制 诈骗”
