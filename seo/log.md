@@ -1,5 +1,18 @@
 # 发布记录与周报
 
+## 2026-12-11 · 每日发布（技巧）
+- 发布：ad-blocker-site-not-working（技巧 / nettips，中英各 1 篇）
+  - zh：/tips/ad-blocker-site-not-working/ 《广告拦截导致网页打不开？单独放行一个网站的方法》，目标关键词“广告拦截 网页打不开”“广告拦截 白名单”
+  - en：/en/tips/ad-blocker-site-not-working/ “Ad Blocker Breaking a Website? How to Allowlist One Site”，目标关键词 “ad blocker breaking website”、“how to allowlist a site in ad blocker”
+- 轮换依据：上一晚发的是资讯（patch-tuesday-december-2026），无资讯顺延记录，今晚按轮换发技巧；下一晚发资讯
+- 选题依据：backlog 中文“广告拦截插件 网页打不开 白名单”。英文结果多为 hongkiat、adblock-tester 等泛泛的白名单教程和 Mozilla 论坛求助帖，中文结果以 AdGuard 自家页面为主，缺少“先判断原因、再按工具放行、讲清放行代价”的完整说明。文中步骤均出自五处（WebFetch 读到正文）：uBlock Origin Lite 官方 FAQ（换过滤模式、停用其他扩展、MV3 规则转换限制、不建议多拦截器并用）；UW-Madison 知识库（uBO/uBOL 按网站关闭过滤的操作，2026-07-17 更新）；AdGuard Windows 支持页（过滤器/用户规则/跟踪保护逐项排查）；Mozilla 支持页（增强型跟踪保护按网站关闭）；1Blocker 帮助页（Safari iOS/Mac 按网站关闭内容拦截器）。与 cloudflare-verify-human-loop 区分：那篇讲 Cloudflare 挑战页，本篇讲拦截器误伤，已互链；未写任何绕过反拦截检测的方法
+- 配图：lib-20261204-06.jpg（线框集装箱码头，一个集装箱标成暖橙色），已登记；图库剩 12 张未使用
+- 去 AI 味：中文扫描“高”项仅 front matter faq/sources 误报（“最快的办法是对照：”“适合想找出具体原因的人：”两处冒号引列表已改；“问题在于”段首零回指已改）；加粗从 10 处减到 0（工具名改为 ### 小标题）。英文破折号 0（仅 sources 标题和 Wisconsin–Madison 专名的连接号）、无 not X but Y、去掉 2 处 never；description 156 字符。中文约 2000 字，英文约 1120 词
+- 未涉及 Hi快，无 /go/ 链接；站内链接 dns-leak、cloudflare-verify-human-loop、smart-vs-global-mode（中英均可达）
+- 站点维护：发布前 main 构建正常（28+28 篇）；发布后 29+29 篇，hreflang 正常
+- backlog：移出已发 1 条，新增 2 条（私人 DNS 去广告导致 App 打不开 zh；uBlock Origin Lite filtering modes en）
+- 用量：WebSearch 5 次，WebFetch 5 次（Mozilla report-breakage 页返回人机验证页 1 次，改读同站另一篇成功）
+
 ## 2026-12-10 · 每日发布（资讯）
 - 发布：patch-tuesday-december-2026（资讯 / security，中英各 1 篇）
   - zh：/news/patch-tuesday-december-2026/ 《微软 12 月补丁星期二：修复 1300 多个漏洞》，目标关键词“微软 12 月补丁”“补丁星期二 12 月”

@@ -19,10 +19,11 @@
 - [zh] VPN 透明度报告 审计报告怎么看 — VPN 审计报告怎么看？范围、日期和结论 — privacy — 2026-12-05 写 no-logs-vpn-meaning 时发现，可内链；不点名评价厂商
 
 - [zh] 冒充客服 钓鱼短信 怎么识别 — 收到“客服退款”短信怎么辨真假？冒充平台诈骗的识别方法 — privacy — 2026-12-06 写 DoorDash 泄露资讯时发现，可内链 doordash-ai-data-breach、foxconn-data-breach-whitearmor
-- [zh] 广告拦截插件 网页打不开 白名单 — 装了广告拦截后网页打不开、验证码不显示怎么办 — nettips — 2026-12-07 写 Cloudflare 验证循环时发现，可内链 cloudflare-verify-human-loop
 - [zh] 退款诈骗 屏幕共享 — 客服让你开屏幕共享“办退款”？会议软件共享屏幕的风险 — privacy — 2026-12-09 写 remote-access-safety 时发现，可内链；只写通用防范
 
 - [zh] Windows 更新失败 怎么办 — Windows 更新装不上、卡住或反复回滚怎么排查 — troubleshooting — 2026-12-10 写 12 月补丁星期二资讯时发现，可内链 patch-tuesday-december-2026
+
+- [zh] 私人 DNS 广告过滤 App 打不开 — 手机设了私人 DNS 去广告后 App 加载不出来怎么排查 — nettips — 2026-12-11 写广告拦截放行技巧时发现，可内链 ad-blocker-site-not-working、dns-leak
 
 ## English
 - [en] best VPN for China travel checklist — China Travel Apps Checklist: What to Download Before You Go — travel
@@ -38,3 +39,4 @@
 - [en] what is a Cloudflare Ray ID — What Is a Cloudflare Ray ID and When Should You Send It? — nettips — 2026-12-07 写 Cloudflare 验证循环时发现，可内链 cloudflare-verify-human-loop；只写官方文档内容
 - [en] TeamViewer two-factor authentication for connections — How to Require Approval Before Anyone Connects to Your PC — howto — 2026-12-09 写 remote-access-safety 时发现，可内链；只写官方文档内容
 - [en] Windows lock screen security settings — How to Lock Down Your Windows Lock Screen (Narrator, Sign-in Options) — howto — 2026-12-10 写 December Patch Tuesday 时发现，可内链 patch-tuesday-december-2026；只写官方设置项
+- [en] uBlock Origin Lite filtering modes explained — uBlock Origin Lite Filtering Modes: Basic, Optimal and Complete — apps — 2026-12-11 写 ad blocker allowlist 时发现，可内链 ad-blocker-site-not-working；只写官方 wiki 内容
