@@ -24,6 +24,7 @@
 - [zh] Windows 更新失败 怎么办 — Windows 更新装不上、卡住或反复回滚怎么排查 — troubleshooting — 2026-12-10 写 12 月补丁星期二资讯时发现，可内链 patch-tuesday-december-2026
 
 - [zh] 私人 DNS 广告过滤 App 打不开 — 手机设了私人 DNS 去广告后 App 加载不出来怎么排查 — nettips — 2026-12-11 写广告拦截放行技巧时发现，可内链 ad-blocker-site-not-working、dns-leak
+- [zh] 数据泄露 赔偿短信 诈骗 — 公司数据泄露后收到“赔偿”短信？借泄露新闻行骗的常见说法 — privacy — 2026-12-12 写雀巢泄露资讯时发现，可内链 nestle-data-breach-december-2026；注意与“冒充客服”条目合并或区分
 
 ## English
 - [en] best VPN for China travel checklist — China Travel Apps Checklist: What to Download Before You Go — travel
@@ -40,3 +41,4 @@
 - [en] TeamViewer two-factor authentication for connections — How to Require Approval Before Anyone Connects to Your PC — howto — 2026-12-09 写 remote-access-safety 时发现，可内链；只写官方文档内容
 - [en] Windows lock screen security settings — How to Lock Down Your Windows Lock Screen (Narrator, Sign-in Options) — howto — 2026-12-10 写 December Patch Tuesday 时发现，可内链 patch-tuesday-december-2026；只写官方设置项
 - [en] uBlock Origin Lite filtering modes explained — uBlock Origin Lite Filtering Modes: Basic, Optimal and Complete — apps — 2026-12-11 写 ad blocker allowlist 时发现，可内链 ad-blocker-site-not-working；只写官方 wiki 内容
+- [en] what is Microsoft Entra ID directory data breach — What Leaks When a Company Directory Is Breached? — privacy — 2026-12-12 写 Nestlé 资讯时发现，可内链 nestle-data-breach-december-2026；只写已报道事实和官方文档

@@ -1,5 +1,19 @@
 # 发布记录与周报
 
+## 2026-12-12 · 每日发布（资讯）
+- 发布：nestle-data-breach-december-2026（资讯 / security，中英各 1 篇）
+  - zh：/news/nestle-data-breach-december-2026/ 《雀巢确认数据泄露：员工和消费者信息被访问》，目标关键词“雀巢 数据泄露”“雀巢 黑客”
+  - en：/en/news/nestle-data-breach-december-2026/ “Nestlé Data Breach: Employee and Consumer Data Accessed”，目标关键词 “Nestlé data breach”、“Nestlé ransom Emperador”
+- 轮换依据：上一晚发的是技巧（ad-blocker-site-not-working），无资讯顺延记录，今晚按轮换发资讯；下一晚发指南
+- 核实：WebSearch standard 只返回标题，改 extended 找到 12-10/11 的新闻汇总，再搜到雀巢事件多家报道。WebFetch 读到 The Record（12-10，Daryna Antoniuk）和 Bitdefender Hot for Security（12-11，Filip Truță）全文，文中事实均出自这两篇：12-07 初步承认、12-10 确认三类数据被访问、声明原话、已通知主管部门与受影响个人；Emperador（51 GB、约 36 万文件、8000 万美元、12-26 期限）与 The Cabal（Entra ID 98.7 万多条）的声称均标明未经核实，两家报道细节有出入处分别注明出处；彭博社信息注明“Bitdefender 援引”。The Record 首次读取因权限请求超时失败 1 次，重新搜索后读取成功。未对任何当事方下结论
+- 选题依据：48 小时内、当事公司已正式确认；涉及消费者数据，可直接给出防诈骗做法。站内无重复关键词，承接 doordash-ai-data-breach（The Cabal 也声称对其负责）
+- 配图：lib-20261209-04.jpg（发光玻璃信封飞过夜色海面），已登记；图库剩 11 张未使用
+- 去 AI 味：中文扫描“高”项仅 front matter faq/sources 误报；“相邻句结构同款”两处已改句式，“最先出现”改为“紧跟着出现”；加粗 0。英文破折号 0（仅 sources 标题）、无 not X but Y、无 never/best 等绝对化用语；description 160 字符。中文约 1470 字，英文约 685 词
+- 未涉及 Hi快，无 /go/ 链接；站内链接 doordash-ai-data-breach、foxconn-data-breach-whitearmor、remote-access-safety（中英均可达）
+- 站点维护：发布前 main 构建正常（29+29 篇）；发布后 30+30 篇，hreflang 正常
+- backlog：新增 2 条（数据泄露后冒充赔偿诈骗 zh；Microsoft Entra ID breach what it means en）
+- 用量：WebSearch 3 次，WebFetch 3 次（含权限超时失败 1 次）
+
 ## 2026-12-11 · 每日发布（技巧）
 - 发布：ad-blocker-site-not-working（技巧 / nettips，中英各 1 篇）
   - zh：/tips/ad-blocker-site-not-working/ 《广告拦截导致网页打不开？单独放行一个网站的方法》，目标关键词“广告拦截 网页打不开”“广告拦截 白名单”
