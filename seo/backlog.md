@@ -26,6 +26,8 @@
 - [zh] 私人 DNS 广告过滤 App 打不开 — 手机设了私人 DNS 去广告后 App 加载不出来怎么排查 — nettips — 2026-12-11 写广告拦截放行技巧时发现，可内链 ad-blocker-site-not-working、dns-leak
 - [zh] 数据泄露 赔偿短信 诈骗 — 公司数据泄露后收到“赔偿”短信？借泄露新闻行骗的常见说法 — privacy — 2026-12-12 写雀巢泄露资讯时发现，可内链 nestle-data-breach-december-2026；注意与“冒充客服”条目合并或区分
 
+- [zh] 密码管理器 怎么选 怎么用 — 密码管理器是什么？换掉重复密码的实际做法 — privacy — 2026-12-13 写数据泄露处理指南时发现，可内链 data-breach-what-to-do
+
 ## English
 - [en] best VPN for China travel checklist — China Travel Apps Checklist: What to Download Before You Go — travel
 - [en] eSIM vs roaming China — eSIM vs Roaming vs Local SIM for a China Trip — travel
@@ -34,7 +36,6 @@
 - [en] split tunneling iPhone Android — How to Use Split Tunneling on iPhone and Android — howto
 - [en] Zoom VPN unstable connection — Zoom Says “Unstable Connection” on a VPN: What It Means — troubleshooting — 2026-11-29 社区帖较多（含 WARP 相关），注意与 vpn-video-call-lag 区分
 - [en] encrypted client hello ECH — What Is Encrypted Client Hello (ECH) and Does It Hide the Sites You Visit? — privacy — 2026-11-30 写 what-can-vpn-see 时发现，可与 dns-leak 互链
-- [en] data breach what to do phishing calls — Your Data Was in a Breach: What to Do in the First 48 Hours — privacy — 2026-12-04 写 Foxconn 资讯时发现，可内链 foxconn-data-breach-whitearmor
 - [en] RAM-only VPN servers — What Are RAM-Only VPN Servers and What Do They Protect? — privacy — 2026-12-05 搜 no-logs vs zero-logs 时发现，可内链 no-logs-vpn-meaning
 - [en] AI-powered cyberattack what it means for consumers — What "AI-Powered Cyberattack" Means for Your Accounts — privacy — 2026-12-06 写 DoorDash 资讯时发现，可内链 doordash-ai-data-breach；只写已报道事实
 - [en] what is a Cloudflare Ray ID — What Is a Cloudflare Ray ID and When Should You Send It? — nettips — 2026-12-07 写 Cloudflare 验证循环时发现，可内链 cloudflare-verify-human-loop；只写官方文档内容
@@ -42,3 +43,4 @@
 - [en] Windows lock screen security settings — How to Lock Down Your Windows Lock Screen (Narrator, Sign-in Options) — howto — 2026-12-10 写 December Patch Tuesday 时发现，可内链 patch-tuesday-december-2026；只写官方设置项
 - [en] uBlock Origin Lite filtering modes explained — uBlock Origin Lite Filtering Modes: Basic, Optimal and Complete — apps — 2026-12-11 写 ad blocker allowlist 时发现，可内链 ad-blocker-site-not-working；只写官方 wiki 内容
 - [en] what is Microsoft Entra ID directory data breach — What Leaks When a Company Directory Is Breached? — privacy — 2026-12-12 写 Nestlé 资讯时发现，可内链 nestle-data-breach-december-2026；只写已报道事实和官方文档
+- [en] how to freeze your credit — How to Freeze and Unfreeze Your Credit With All Three Bureaus — privacy — 2026-12-13 写 data-breach-what-to-do 时发现，可内链；只写官方说明内容

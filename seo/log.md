@@ -1,5 +1,18 @@
 # 发布记录与周报
 
+## 2026-12-13 · 每日发布（指南）
+- 发布：data-breach-what-to-do（指南 / privacy，中英各 1 篇）
+  - zh：/guides/data-breach-what-to-do/ 《个人信息泄露了怎么办？按泄露类型逐项处理》，目标关键词“个人信息泄露了怎么办”“数据泄露后怎么办”
+  - en：/en/guides/data-breach-what-to-do/ “What to Do After a Data Breach: Steps by Type of Data Exposed”，目标关键词 “what to do after a data breach”、“data breach what to do”
+- 轮换依据：上一晚发的是资讯（nestle-data-breach-december-2026），无资讯顺延记录，今晚按轮换发指南；下一晚发资讯
+- 选题依据：backlog 英文 “data breach what to do”，合并中文“身份证号泄露怎么办”的部分内容（身份证号一节）。英文结果多为 FTC/州政府说明页和 Norton、Experian、Tom's Guide 等清单式文章，中文结果多为企业应对指南和泛泛的清单，缺少“按泄露的信息类型分别处理”的完整说明。承接本月雀巢、DoorDash、富士康三篇泄露资讯。文中事实出自五处（WebFetch 读到正文）：北卡州信息技术部 2026-06-09 指南（改密码+MFA、锁卡、警惕假装帮忙处理泄露的联系、信用冻结免费且三家在线办理并保存 PIN、IdentityTheft.gov、儿童信用记录与冻结）；FTC《Data Breaches: What to know, What to do》（2016，按 SSN/登录信息/银行卡分别处理、annualcreditreport.com、冻结或欺诈警报、提早报税）；加州总检察长消费者说明（2014 年页面，只用同密码账号一起改、密保问题、密码管理器、信用监测不提醒已有卡盗刷、借记卡报告越晚损失可能越大，未用其中的电话号码和具体金额/天数）；网信办发布的《个人信息保护法》第四十五、四十七、五十七、六十五条；新华网 2022-07-21“一证通查 2.0”报道（文中注明入口和覆盖范围以官方最新说明为准）。法律内容注明“一般介绍，不构成法律意见，以当地法规为准”
+- 配图：lib-20261209-02.jpg（俯视巨大指纹化作发光等高线地形），已登记；图库剩 10 张未使用
+- 去 AI 味：中文扫描“高”项仅 front matter faq/sources 误报（4 处冒号引列表已改为句号或完整句）；加粗从 4 处减到 0（误解一节改为 ### 问句小标题），删去 3 处“最”。英文破折号 0（仅 sources 标题）、无 not X but Y、无 never/best 等绝对化用语，“strongest protections”改为“a key protection”；description 157 字符。中文正文约 3990 字，英文约 2180 词（含表格）
+- 未涉及 Hi快，无 /go/ 链接；站内链接 nestle-data-breach-december-2026、doordash-ai-data-breach、foxconn-data-breach-whitearmor、remote-access-safety、what-can-vpn-see（中英均可达）
+- 站点维护：发布前 main 构建正常（30+30 篇）；中文 sources 标题含冒号导致 YAML 报错，已加引号修复；发布后 31+31 篇，hreflang 正常
+- backlog：移出已发 1 条（en data breach what to do），新增 2 条（密码管理器 zh；how to freeze your credit en）
+- 用量：WebSearch 5 次，WebFetch 4 次
+
 ## 2026-12-12 · 每日发布（资讯）
 - 发布：nestle-data-breach-december-2026（资讯 / security，中英各 1 篇）
   - zh：/news/nestle-data-breach-december-2026/ 《雀巢确认数据泄露：员工和消费者信息被访问》，目标关键词“雀巢 数据泄露”“雀巢 黑客”
