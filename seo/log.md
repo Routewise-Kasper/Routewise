@@ -1,5 +1,19 @@
 # 发布记录与周报
 
+## 2026-12-14 · 每日发布（资讯）
+- 发布：ryanair-apexx-data-breach（资讯 / security，中英各 1 篇）
+  - zh：/news/ryanair-apexx-data-breach/ 《瑞安航空数据泄露：50 万乘客信息经支付商 APEXX 外泄》，目标关键词“瑞安航空 数据泄露”“Ryanair 信息泄露”
+  - en：/en/news/ryanair-apexx-data-breach/ “Ryanair Data Breach: 500,000 Passengers Hit via APEXX”，目标关键词 “Ryanair data breach”、“APEXX breach”
+- 轮换依据：上一晚发的是指南（data-breach-what-to-do），无资讯顺延记录，今晚按轮换发资讯；下一晚发技巧
+- 核实：WebSearch standard 找到 The Hacker News 12-07 周报（超出 48 小时），extended 找到 12-12 周报和 12-13 CSA 简报作线索。候选 Cloudflare 1.1.1.1 退出比利时（CyberInsider 12-10）超出 48 小时，未写资讯，转入 backlog。瑞安航空事件 12-11 确认，WebFetch 读到 BleepingComputer（12-11 15:16，Lawrence Abrams）和 Security Affairs（12-11 23:08 UTC，Pierluigi Paganini）全文，文中事实均出自这两篇：约 50 万乘客、12-03 前后 APEXX 数据库被访问、姓名/联系方式/订座号外泄、支付信息称未受影响、暂停 APEXX 收款、受影响订单锁定在线改名改期改航线（行李和选座仍可在线）、向爱尔兰数据保护委员会报告（BleepingComputer 说法，Security Affairs 只写“数据保护机构”，文中注明出处）、瑞安航空和 APEXX 声明原话。Security Affairs 关联文章标题提到 Wizz Air 和 Jet2，搜索未能核实与 APEXX 的关系，未写入。“管理预订只需姓名和订座号”作为一般背景以审慎措辞写出，注明瑞安航空未解释限制原因。未对任何当事方下结论
+- 选题依据：48 小时内、当事公司已正式确认；涉及普通乘客，可直接给出防诈骗做法。站内无重复关键词，承接 nestle-data-breach-december-2026 和 data-breach-what-to-do
+- 配图：lib-20261129-06.jpg（漂浮的玻璃护照与登机牌），已登记；图库剩 9 张未使用
+- 去 AI 味：中文扫描“高”项仅 front matter faq/sources 误报；删去一处“不在…而在”句式和一句引列表的空转句；加粗 0、破折号 0。英文破折号 0（仅 sources 标题）、无 not X but Y；“never”只出现在瑞安航空声明原话的引语里；description 159 字符。中文约 1150 字，英文约 700 词
+- 未涉及 Hi快，无 /go/ 链接；站内链接 nestle-data-breach-december-2026、data-breach-what-to-do、public-wifi-safety（tips 版块，中英均可达）
+- 站点维护：发布前 main 构建正常（31+31 篇）；发布后 32+32 篇，hreflang 正常
+- backlog：新增 2 条（公共 DNS 怎么选 zh；airline booking reference phishing en）
+- 用量：WebSearch 5 次，WebFetch 4 次
+
 ## 2026-12-13 · 每日发布（指南）
 - 发布：data-breach-what-to-do（指南 / privacy，中英各 1 篇）
   - zh：/guides/data-breach-what-to-do/ 《个人信息泄露了怎么办？按泄露类型逐项处理》，目标关键词“个人信息泄露了怎么办”“数据泄露后怎么办”

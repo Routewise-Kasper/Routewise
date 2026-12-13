@@ -34,7 +34,7 @@
 | lib-20261129-03.jpg | 俯视夜间城市立交，车流光轨化作数据流，一条暖色路线被标亮 | 未使用 |
 | lib-20261129-04.jpg | 半透明 AI 芯片剖面，内部神经网络像星座一样闪烁（紫蓝） | google-search-ai-training-opt-out |
 | lib-20261129-05.jpg | 雾中雷达屏，扫描光束扫出几个暖橙色信号点 | what-can-vpn-see |
-| lib-20261129-06.jpg | 漂浮的玻璃护照与登机牌，背后是夜色中的航线弧线 | 未使用 |
+| lib-20261129-06.jpg | 漂浮的玻璃护照与登机牌，背后是夜色中的航线弧线 | ryanair-apexx-data-breach |
 | lib-20261129-07.jpg | 雨夜窗玻璃上的水珠，每颗映出一个发光网络节点 | vpn-video-call-lag |
 | lib-20261129-08.jpg | 盾形光幕挡住像素风暴，冲击处有暖色火花 | chatgpt-vpn-errors |
 | lib-20261204-01.jpg | 暗处悬浮的冰晶状多面体，内核封着一粒暖橙色光点 | no-logs-vpn-meaning |

@@ -27,6 +27,7 @@
 - [zh] 数据泄露 赔偿短信 诈骗 — 公司数据泄露后收到“赔偿”短信？借泄露新闻行骗的常见说法 — privacy — 2026-12-12 写雀巢泄露资讯时发现，可内链 nestle-data-breach-december-2026；注意与“冒充客服”条目合并或区分
 
 - [zh] 密码管理器 怎么选 怎么用 — 密码管理器是什么？换掉重复密码的实际做法 — privacy — 2026-12-13 写数据泄露处理指南时发现，可内链 data-breach-what-to-do
+- [zh] 公共 DNS 怎么选（1.1.1.1、8.8.8.8、9.9.9.9 等的区别与更换方法） — 公共DNS推荐 — howto — 2026-12-14 调研时看到 Cloudflare 宣布 2027-01-02 起停止在比利时提供 1.1.1.1（CyberInsider 12-10 报道，超出 48 小时未写资讯），可内链 dns-leak；只写官方文档内容
 
 ## English
 - [en] best VPN for China travel checklist — China Travel Apps Checklist: What to Download Before You Go — travel
@@ -44,3 +45,4 @@
 - [en] uBlock Origin Lite filtering modes explained — uBlock Origin Lite Filtering Modes: Basic, Optimal and Complete — apps — 2026-12-11 写 ad blocker allowlist 时发现，可内链 ad-blocker-site-not-working；只写官方 wiki 内容
 - [en] what is Microsoft Entra ID directory data breach — What Leaks When a Company Directory Is Breached? — privacy — 2026-12-12 写 Nestlé 资讯时发现，可内链 nestle-data-breach-december-2026；只写已报道事实和官方文档
 - [en] how to freeze your credit — How to Freeze and Unfreeze Your Credit With All Three Bureaus — privacy — 2026-12-13 写 data-breach-what-to-do 时发现，可内链；只写官方说明内容
+- [en] airline booking reference phishing — Booking Reference Scams: How to Check if an Airline Message Is Real — privacy — 2026-12-14 写 Ryanair 资讯时发现，可内链 ryanair-apexx-data-breach；只写航空公司官方提醒内容
