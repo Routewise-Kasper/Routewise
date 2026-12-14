@@ -1,5 +1,18 @@
 # 发布记录与周报
 
+## 2026-12-15 · 每日发布（技巧）
+- 发布：private-dns-ad-blocking-apps（技巧 / nettips，中英各 1 篇）
+  - zh：/tips/private-dns-ad-blocking-apps/ 《私人 DNS 去广告后 App 打不开？排查与放行方法》，目标关键词“私人 DNS 去广告 App 打不开”“私人 DNS 放行”
+  - en：/en/tips/private-dns-ad-blocking-apps/ “Private DNS Ad Blocking Breaking an App? How to Fix It”，目标关键词 “private DNS ad blocking breaking apps”、“NextDNS allowlist app not working”
+- 轮换依据：上一晚发的是资讯（ryanair-apexx-data-breach），无资讯顺延记录，今晚按轮换发技巧；下一晚发资讯
+- 选题依据：backlog 中文“私人 DNS 广告过滤 App 打不开”。英文结果以 NextDNS 社区求助帖为主（多个“allowlist not working”“app doesn't work while NextDNS is enabled”帖子），中文结果多为 Private DNS 设置教程，缺少“确认原因→查日志找第三方域名→放行→放行后仍不行”的完整说明。承接 ad-blocker-site-not-working（浏览器层）。文中事实出自六处（WebFetch 读到正文）：Android 帮助（私人 DNS 菜单路径、三个选项、建议保持开启、只保护 DNS 查询和应答）；Cloudflare 博客（Android 9 引入、DoT、须填主机名、1dot1dot1dot1.cloudflare-dns.com、域名仍可能被看到）；AdGuard DNS 知识库概览（查询日志、安全设置含新注册域名 30 天）、用户规则（添加规则步骤）、已知问题（Chrome 安全 DNS 绕过系统 DNS）；NextDNS 社区帖（红条表示拦截、主域名已解析而第三方域名被拦、逐个放行、放行列表变长削弱过滤），社区说法均注明“社区回答”，未当作官方说明。“开关飞行模式或重启”为一般操作建议
+- 配图：lib-20261129-03.jpg（俯视夜间城市立交，一条暖色路线被标亮），已登记；图库剩 8 张未使用
+- 去 AI 味：中文扫描“高”项仅 front matter faq/sources 误报；初稿列表中 4 处加粗已去掉，加粗 0，“最省事”改为“先做对照测试”，无“最”字。英文破折号 0（仅 sources 标题）、无 not X but Y；2 处 never 改为 don't；标题初稿 71 字符超限，改为 54 字符；description 158 字符。中文约 1900 字，英文约 1080 词
+- 未涉及 Hi快，无 /go/ 链接；站内链接 ad-blocker-site-not-working、dns-leak、what-can-vpn-see（中英均可达）
+- 站点维护：发布前 main 构建正常（32+32 篇）；发布后 33+33 篇，hreflang 正常
+- backlog：移出已发 1 条，新增 2 条（Chrome 安全 DNS zh；iPhone Limit IP Address Tracking en）
+- 用量：WebSearch 6 次，WebFetch 7 次
+
 ## 2026-12-14 · 每日发布（资讯）
 - 发布：ryanair-apexx-data-breach（资讯 / security，中英各 1 篇）
   - zh：/news/ryanair-apexx-data-breach/ 《瑞安航空数据泄露：50 万乘客信息经支付商 APEXX 外泄》，目标关键词“瑞安航空 数据泄露”“Ryanair 信息泄露”
