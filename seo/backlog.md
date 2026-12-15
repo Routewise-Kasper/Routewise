@@ -30,6 +30,8 @@
 
 - [zh] Chrome 安全 DNS 设置 — Chrome“使用安全 DNS”是什么？要不要开、和系统 DNS 的关系 — nettips — 2026-12-15 写私人 DNS 放行技巧时发现（AdGuard DNS 已知问题页提到 Chrome 安全 DNS 会绕过系统 DNS），可内链 private-dns-ad-blocking-apps、dns-leak
 
+- [zh] Mac 远程登录 SSH 关闭 — Mac 的“远程登录”“屏幕共享”要不要开？共享设置逐项说明 — howto — 2026-12-16 写苹果 12 月更新资讯时发现（OpenSSH 漏洞旧版 macOS 未修），可内链 apple-security-updates-december-2026、remote-access-safety；只写官方设置项
+
 ## English
 - [en] best VPN for China travel checklist — China Travel Apps Checklist: What to Download Before You Go — travel
 - [en] eSIM vs roaming China — eSIM vs Roaming vs Local SIM for a China Trip — travel
@@ -48,3 +50,4 @@
 - [en] how to freeze your credit — How to Freeze and Unfreeze Your Credit With All Three Bureaus — privacy — 2026-12-13 写 data-breach-what-to-do 时发现，可内链；只写官方说明内容
 - [en] airline booking reference phishing — Booking Reference Scams: How to Check if an Airline Message Is Real — privacy — 2026-12-14 写 Ryanair 资讯时发现，可内链 ryanair-apexx-data-breach；只写航空公司官方提醒内容
 - [en] iPhone Limit IP Address Tracking DNS — What Limit IP Address Tracking Does to Your DNS Settings on iPhone — nettips — 2026-12-15 写 Private DNS 放行技巧时发现（AdGuard DNS 已知问题页），可内链 private-dns-ad-blocking-apps；只写官方文档内容
+- [en] what is a sandbox escape iPhone — What Is a Sandbox Escape and Why Do Phone Updates Fix So Many? — basics — 2026-12-16 写 Apple December updates 时发现，可内链 apple-security-updates-december-2026；只写已报道事实和官方文档

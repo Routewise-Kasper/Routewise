@@ -1,5 +1,19 @@
 # 发布记录与周报
 
+## 2026-12-16 · 每日发布（资讯）
+- 发布：apple-security-updates-december-2026（资讯 / security，中英各 1 篇）
+  - zh：/news/apple-security-updates-december-2026/ 《苹果 12 月安全更新：iOS 27.3 修复数百个漏洞》，目标关键词“苹果 安全更新 12 月”“iOS 27.3 更新”
+  - en：/en/news/apple-security-updates-december-2026/ “Apple's December Updates: iOS 27.3 Fixes Hundreds of Flaws”，目标关键词 “Apple security updates December 2026”、“iOS 27.3 security”
+- 轮换依据：上一晚发的是技巧（private-dns-ad-blocking-apps），无资讯顺延记录，今晚按轮换发资讯；下一晚发指南
+- 核实：WebSearch standard 两次只返回标题，改 extended；读 SecurityWeek 和 Security Affairs 首页找到 12-14/15 的新闻。苹果更新 WebFetch 读到 SecurityWeek（12-15 7:28 ET，Eduard Kovacs）和 SANS ISC 日记（12-15，Johannes Ullrich）正文，文中事实均出自这两篇：10 份公告、347 / 331 两种计数（分别注明出处并在 FAQ 解释口径）、CVE-2026-125350（libxslt，谷歌 11-09 修复 Chrome 时称已被利用，未见针对苹果用户的利用证据）、各平台版本号、macOS 323 个 CVE、OpenSSH 仅 Golden Gate 修复、CUPS 三版均修、20 个 root 提权、9 个绕过 Gatekeeper、iOS 159 个中 16 个独有、visionOS 117 个、Xcode 3 个；“hotd0g”沙盒逃逸按 SANS 原话写为未定论。发布日期按 SecurityWeek“周一发布”写作美国时间 12-14。设置路径和“关闭远程登录”为一般操作建议。未对任何当事方下结论
+- 选题依据：48 小时内、厂商正式发布、读者可直接操作。站内无重复关键词，承接 patch-tuesday-december-2026。其他候选（Woolworths 网络攻击、Deloitte 工资数据泄露、五家欧洲航空公司泄露）未写，留作后续线索
+- 配图：lib-20261209-01.jpg（悬浮玻璃沙漏流下发光像素），已登记；图库剩 7 张未使用
+- 去 AI 味：中文扫描“高”项仅 front matter faq/sources 误报；“最受关注”改为“唯一有在野利用记录”，加粗 0、破折号 0。英文破折号 0（仅 sources 标题）、无 not X but Y、无绝对化用语；标题初稿 67 字符超限，改为 59 字符；description 156 字符。中文约 1290 字，英文约 760 词
+- 未涉及 Hi快，无 /go/ 链接；站内链接 patch-tuesday-december-2026、remote-access-safety、public-wifi-safety（中英均可达）
+- 站点维护：发布前 main 构建正常（33+33 篇）；发布后 34+34 篇，hreflang 正常
+- backlog：新增 2 条（Mac 远程登录 SSH 关闭 zh；what is a sandbox escape en）
+- 用量：WebSearch 4 次，WebFetch 5 次
+
 ## 2026-12-15 · 每日发布（技巧）
 - 发布：private-dns-ad-blocking-apps（技巧 / nettips，中英各 1 篇）
   - zh：/tips/private-dns-ad-blocking-apps/ 《私人 DNS 去广告后 App 打不开？排查与放行方法》，目标关键词“私人 DNS 去广告 App 打不开”“私人 DNS 放行”
