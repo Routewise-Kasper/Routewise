@@ -1,5 +1,18 @@
 # 发布记录与周报
 
+## 2026-12-17 · 每日发布（指南）
+- 发布：public-dns-servers（指南 / howto，中英各 1 篇）
+  - zh：/guides/public-dns-servers/ 《公共 DNS 怎么选？常见地址的区别和更换方法》，目标关键词“公共DNS推荐”“公共 DNS 怎么选”“223.5.5.5 1.1.1.1 区别”
+  - en：/en/guides/public-dns-servers/ “Public DNS Servers Compared: How to Choose and Switch”，目标关键词 “public DNS server comparison”、“1.1.1.1 vs 8.8.8.8 vs 9.9.9.9”、“how to change DNS server”
+- 轮换依据：上一晚发的是资讯（apple-security-updates-december-2026），无资讯顺延记录，今晚按轮换发指南；下一晚发资讯
+- 选题依据：backlog 中文“公共 DNS 怎么选”。中文结果以 V2EX 讨论帖、CSDN/博客园地址合集为主，英文结果多为 “best DNS servers” 清单文，普遍只列地址和测速，缺少“解析器原理→CDN/ECS 距离→日志→过滤→主备搭配→各设备更换与回退”的完整说明。承接 dns-leak、private-dns-ad-blocking-apps。文中事实出自 WebFetch 读到正文的官方文档：Cloudflare IP 地址页（含家庭版 1.1.1.2/1.1.1.3）与隐私页（不存来源 IP、25 小时删除、不出售、四大审计，页面未提 ECS，文中未写 Cloudflare 的 ECS 做法）；Cloudflare 博客（DoT 主机名，沿用 private-dns 一文来源）；Google Get Started（地址、改前记录原设置、仅建议熟悉系统者修改、各系统步骤、浏览器测试法、回退、运营商可能写死 DNS、VPN 可能覆盖私人 DNS）、Privacy（临时日志 24–48 小时、永久日志抽样去 IP）、FAQ（ECS、CDN 按解析器位置分配、混用取最弱一档、DNSSEC）；Quad9 Services（四组地址、ECS 版本）与 FAQs（NXDOMAIN + AUTHORITY: 0 为拦截）；阿里公共 DNS 接入说明（地址、DoH/DoT、明文应答可能被篡改、ECS 掩码与隐私）；腾讯云 Public DNS 免费版说明（地址、doh.pub/dot.pub、20 QPS、不承诺 SLA、安卓 DoT 不支持拦截规则）。Windows 11 设置路径、新版 macOS 路径为通用系统操作说明。Cloudflare 比利时停服线索（CyberInsider 12-10）未读原文，未写入
+- 配图：lib-20261209-07.jpg（半展开的玻璃折叠地图，中间一枚暖色定位光点），已登记；图库剩 14 张未使用
+- 去 AI 味：中文扫描“高”项仅 front matter faq/sources 误报，破折号 0、加粗 0、提示性冒号 0；“哪个 DNS 最快”“测速第一”改为“测速排行”“测速排名靠前”，“最好”改为“建议”，剩余“最近/最弱”为引述谷歌 FAQ 的客观描述；description 初稿 116 字超限，改为 87 字。英文破折号 0（仅 sources 标题）、无 not X but Y、去掉 3 处 actually、1 处 never、1 处 best；标题 53 字符，description 157 字符。中文正文约 3640 字，英文约 2190 词（不含表格）
+- 未涉及 Hi快，无 /go/ 链接；站内链接 what-can-vpn-see、vpn-latency、private-dns-ad-blocking-apps、dns-leak、smart-vs-global-mode（中英均可达）
+- 站点维护：发布前 main 构建正常（34+34 篇）；发布后 35+35 篇，hreflang 正常（zh-CN / en / x-default）。git push 提示仓库已迁移到 Routewise-Kasper/Routewise（大小写变化），推送成功
+- backlog：移出已发 1 条，新增 2 条（DoH 和 DoT 区别 zh；router won't change DNS en）
+- 用量：WebSearch 6 次，WebFetch 14 次（含 Google 两页权限请求超时失败 2 次，重新搜索后读取成功）
+
 ## 2026-12-16 · 每日发布（资讯）
 - 发布：apple-security-updates-december-2026（资讯 / security，中英各 1 篇）
   - zh：/news/apple-security-updates-december-2026/ 《苹果 12 月安全更新：iOS 27.3 修复数百个漏洞》，目标关键词“苹果 安全更新 12 月”“iOS 27.3 更新”
