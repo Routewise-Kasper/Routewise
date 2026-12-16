@@ -26,11 +26,12 @@
 - [zh] 数据泄露 赔偿短信 诈骗 — 公司数据泄露后收到“赔偿”短信？借泄露新闻行骗的常见说法 — privacy — 2026-12-12 写雀巢泄露资讯时发现，可内链 nestle-data-breach-december-2026；注意与“冒充客服”条目合并或区分
 
 - [zh] 密码管理器 怎么选 怎么用 — 密码管理器是什么？换掉重复密码的实际做法 — privacy — 2026-12-13 写数据泄露处理指南时发现，可内链 data-breach-what-to-do
-- [zh] 公共 DNS 怎么选（1.1.1.1、8.8.8.8、9.9.9.9 等的区别与更换方法） — 公共DNS推荐 — howto — 2026-12-14 调研时看到 Cloudflare 宣布 2027-01-02 起停止在比利时提供 1.1.1.1（CyberInsider 12-10 报道，超出 48 小时未写资讯），可内链 dns-leak；只写官方文档内容
 
 - [zh] Chrome 安全 DNS 设置 — Chrome“使用安全 DNS”是什么？要不要开、和系统 DNS 的关系 — nettips — 2026-12-15 写私人 DNS 放行技巧时发现（AdGuard DNS 已知问题页提到 Chrome 安全 DNS 会绕过系统 DNS），可内链 private-dns-ad-blocking-apps、dns-leak
 
 - [zh] Mac 远程登录 SSH 关闭 — Mac 的“远程登录”“屏幕共享”要不要开？共享设置逐项说明 — howto — 2026-12-16 写苹果 12 月更新资讯时发现（OpenSSH 漏洞旧版 macOS 未修），可内链 apple-security-updates-december-2026、remote-access-safety；只写官方设置项
+
+- [zh] DNS over HTTPS 是什么 DoH DoT 区别 — DoH 和 DoT 有什么区别？加密 DNS 的原理和开启方法 — privacy — 2026-12-17 写 public-dns-servers 时发现，可内链 public-dns-servers、dns-leak；只写官方文档内容
 
 ## English
 - [en] best VPN for China travel checklist — China Travel Apps Checklist: What to Download Before You Go — travel
@@ -51,3 +52,4 @@
 - [en] airline booking reference phishing — Booking Reference Scams: How to Check if an Airline Message Is Real — privacy — 2026-12-14 写 Ryanair 资讯时发现，可内链 ryanair-apexx-data-breach；只写航空公司官方提醒内容
 - [en] iPhone Limit IP Address Tracking DNS — What Limit IP Address Tracking Does to Your DNS Settings on iPhone — nettips — 2026-12-15 写 Private DNS 放行技巧时发现（AdGuard DNS 已知问题页），可内链 private-dns-ad-blocking-apps；只写官方文档内容
 - [en] what is a sandbox escape iPhone — What Is a Sandbox Escape and Why Do Phone Updates Fix So Many? — basics — 2026-12-16 写 Apple December updates 时发现，可内链 apple-security-updates-december-2026；只写已报道事实和官方文档
+- [en] router DNS settings not changing ISP — Router Won't Let You Change DNS? Why ISPs Lock It and What You Can Do — troubleshooting — 2026-12-17 写 public-dns-servers 时发现（谷歌文档提到部分运营商把 DNS 写死），可内链 public-dns-servers；只写官方文档内容
