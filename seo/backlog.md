@@ -31,6 +31,8 @@
 
 - [zh] Mac 远程登录 SSH 关闭 — Mac 的“远程登录”“屏幕共享”要不要开？共享设置逐项说明 — howto — 2026-12-16 写苹果 12 月更新资讯时发现（OpenSSH 漏洞旧版 macOS 未修），可内链 apple-security-updates-december-2026、remote-access-safety；只写官方设置项
 
+- [zh] 医疗信息泄露 怎么办 — 体检、检测报告泄露了怎么办？医疗数据和普通个人信息的区别 — privacy — 2026-12-18 写雅培泄露资讯时发现，可内链 abbott-exact-sciences-data-breach、data-breach-what-to-do；只写通用防范，法律相关措辞审慎
+
 - [zh] DNS over HTTPS 是什么 DoH DoT 区别 — DoH 和 DoT 有什么区别？加密 DNS 的原理和开启方法 — privacy — 2026-12-17 写 public-dns-servers 时发现，可内链 public-dns-servers、dns-leak；只写官方文档内容
 
 ## English
@@ -53,3 +55,4 @@
 - [en] iPhone Limit IP Address Tracking DNS — What Limit IP Address Tracking Does to Your DNS Settings on iPhone — nettips — 2026-12-15 写 Private DNS 放行技巧时发现（AdGuard DNS 已知问题页），可内链 private-dns-ad-blocking-apps；只写官方文档内容
 - [en] what is a sandbox escape iPhone — What Is a Sandbox Escape and Why Do Phone Updates Fix So Many? — basics — 2026-12-16 写 Apple December updates 时发现，可内链 apple-security-updates-december-2026；只写已报道事实和官方文档
 - [en] router DNS settings not changing ISP — Router Won't Let You Change DNS? Why ISPs Lock It and What You Can Do — troubleshooting — 2026-12-17 写 public-dns-servers 时发现（谷歌文档提到部分运营商把 DNS 写死），可内链 public-dns-servers；只写官方文档内容
+- [en] voice phishing vishing employees how it works — What Is Vishing? How Phone Scams Talk Their Way Past Staff and Users — privacy — 2026-12-18 写 Abbott 资讯时发现（雅培称入侵靠电话钓鱼），可内链 abbott-exact-sciences-data-breach、remote-access-safety；只写已报道事实和官方说明
