@@ -1,5 +1,19 @@
 # 发布记录与周报
 
+## 2026-12-18 · 每日发布（资讯）
+- 发布：abbott-exact-sciences-data-breach（资讯 / security，中英各 1 篇）
+  - zh：/news/abbott-exact-sciences-data-breach/ 《雅培数据泄露：癌症诊断业务开始通知受影响者》，目标关键词“雅培 数据泄露”“Exact Sciences 数据泄露”
+  - en：/en/news/abbott-exact-sciences-data-breach/ “Abbott Data Breach: Cancer Diagnostics Unit Begins Notifications”，目标关键词 “Abbott data breach”、“Exact Sciences data breach notification”
+- 轮换依据：上一晚发的是指南（public-dns-servers），无资讯顺延记录，今晚按轮换发资讯；下一晚发技巧
+- 核实：WebSearch standard 两次只返回标题，改 extended；读 SecurityWeek 首页拿到 12-16/17 新闻列表。BleepingComputer 司法部 NemesIIS 一文 WebFetch 报 server_error，重试被拒，未用；CSA 12-17 简报 client_error。雅培事件 WebFetch 读到 SecurityWeek（12-17 5:54 ET，Eduard Kovacs）正文和加州总检察长公开的 Exact Sciences 通知信模板（PDF），文中事实均出自这两份：6-19 前后入侵、7-08 发现、7-15 ShinyHunters 认领（标明为团伙说法、未核实）、7-16 首次披露、8 月初雅培称电话钓鱼且无加密勒索软件（标明为雅培说法）、HIBP 近 1100 万邮箱、11-23 审查完成、12-11 开始通知、德州约 130 万人；14,458,982 人来自 BreachTally/AcidPeak/Breach Census，SecurityWeek 称无法核实，文中单独说明且标题未用该数字；数据类型、Kroll 24 个月免费监控、通知信建议均出自通知信模板（未写客服电话）。ABC6 报道因网址过长被代理拒绝，未用。未对任何当事方下结论
+- 选题依据：48 小时内、当事公司已正式通知、涉及消费者医疗和社保号数据，可直接给出处理步骤。站内无重复关键词，承接 nestle-data-breach-december-2026、data-breach-what-to-do。其他候选（司法部经 NemesIIS 被入侵、Redis 开发系统被入侵、美国保险公司攻击潮、Trend Micro）偏企业向，留作线索
+- 配图：lib-20261216-03.jpg（微微开启的同心齿轮金库门），已登记；图库剩 13 张未使用
+- 去 AI 味：中文扫描“高”项仅 front matter faq/sources 误报（两处冒号引列表已改为句号）；删去一处“没有…而是”句式；加粗 0、破折号 0；description 88 字。英文破折号 0（仅 sources 标题）、删去一处 “X, not Y” 收尾、无 never/best 等绝对化用语；标题 64 字符，description 初稿 162 字符改为 156。中文约 1280 字，英文约 770 词
+- 未涉及 Hi快，无 /go/ 链接；站内链接 nestle-data-breach-december-2026、data-breach-what-to-do、remote-access-safety（中英均可达）
+- 站点维护：发布前 main 构建正常（35+35 篇）；发布后 36+36 篇，hreflang 正常（zh-CN / en / x-default）
+- backlog：新增 2 条（医疗信息泄露怎么办 zh；what is vishing en）
+- 用量：WebSearch 5 次，WebFetch 8 次（含失败 3 次、被拒 1 次）
+
 ## 2026-12-17 · 每日发布（指南）
 - 发布：public-dns-servers（指南 / howto，中英各 1 篇）
   - zh：/guides/public-dns-servers/ 《公共 DNS 怎么选？常见地址的区别和更换方法》，目标关键词“公共DNS推荐”“公共 DNS 怎么选”“223.5.5.5 1.1.1.1 区别”
