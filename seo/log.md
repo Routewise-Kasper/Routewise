@@ -1,5 +1,18 @@
 # 发布记录与周报
 
+## 2026-12-19 · 每日发布（技巧）
+- 发布：chrome-secure-dns（技巧 / nettips，中英各 1 篇）
+  - zh：/tips/chrome-secure-dns/ 《Chrome“使用安全 DNS”要不要开？各选项说明》，目标关键词“Chrome 安全 DNS”“使用安全 DNS 要不要开”
+  - en：/en/tips/chrome-secure-dns/ “Chrome's Use Secure DNS Setting: Should It Be On or Off?”，目标关键词 “Chrome secure DNS”、“should I use secure DNS in Chrome”
+- 轮换依据：上一晚发的是资讯（abbott-exact-sciences-data-breach），无资讯顺延记录，今晚按轮换发技巧；下一晚发资讯
+- 选题依据：backlog 中文“Chrome 安全 DNS 设置”。中文结果以 V2EX 讨论帖为主，英文结果多为 ghacks、pureinfotech 等开关教程，只讲在哪里开关，缺少“自动模式和自定义模式的区别→退回机制→和系统 DNS、私人 DNS、过滤服务、VPN 的关系→按情况取舍”的说明。与 backlog 中“DoH 和 DoT 区别”（指南）区分：本篇只讲 Chrome 这个设置，不展开协议对比。承接 private-dns-ad-blocking-apps、public-dns-servers、dns-leak。文中事实出自 WebFetch 读到正文的来源：Chrome 帮助页（加密查找过程、自动模式出错退回明文、自定义不退回且报找不到服务器 IP、安卓路径、受管理设备或家长控制时不可用）；Chromium 博客 2020-05-19（Chrome 83、ChromeOS/Windows/macOS、匹配当前服务商、退回同一服务商普通 DNS、Windows 家长控制和企业策略时停用、保留服务商附加功能）、2020-09-02（Chrome 85 安卓、同样适用于已设的私人 DNS、受管理环境停用）、2019-10（无强制更换 DNS 服务商计划）；Chromium 开发者文档（自定义可填多个模板空格分隔）；AdGuard DNS 已知问题页（Chrome 用自己的 DNS 时面板看不到请求、关闭后改用系统 DNS）；Microsoft Learn DnsOverHttpsMode（off/automatic/secure 三档）。电脑版路径和 chrome://settings/security 出自 ghacks 2021-10 教程。“指定服务商后浏览器查询不走 VPN 给的 DNS”为上述“Chrome 用自己的 DNS”的直接推论，文中建议用 DNS 泄漏测试自行确认。iOS 版帮助页内容未读到，文中未写 iPhone 步骤；中文界面里除“使用安全 DNS”“隐私和安全”“安全”外的选项名称未核实，按描述写，未加引号
+- 配图：lib-20261216-04.jpg（雾中群岛由青色光线悬索桥相连，远处一岛暖灯），已登记；图库剩 12 张未使用
+- 去 AI 味：中文扫描“高”项仅 front matter faq/sources 误报；删去一句引出下文的空转句；加粗 0、破折号 0、无“最”等绝对化用语。英文破折号 0（仅 sources 标题）、无 not X but Y、“never”小标题改写，无 best/guaranteed；标题 56 字符，description 初稿 162 字符改为 156。中文约 1820 字，英文约 990 词
+- 未涉及 Hi快，无 /go/ 链接；站内链接 private-dns-ad-blocking-apps、dns-leak、public-dns-servers、ad-blocker-site-not-working（中英均可达）
+- 站点维护：发布前 main 构建正常（36+36 篇）；发布后 37+37 篇，hreflang 正常（zh-CN / en / x-default）。推送仍提示仓库已迁移到 Routewise-Kasper/Routewise，推送成功
+- backlog：移出已发 1 条，新增 2 条（家长控制 DNS 过滤 zh；Firefox DNS over HTTPS settings en）
+- 用量：WebSearch 5 次，WebFetch 9 次（含 Google Workspace 知识库重定向未跟进 1 次）
+
 ## 2026-12-18 · 每日发布（资讯）
 - 发布：abbott-exact-sciences-data-breach（资讯 / security，中英各 1 篇）
   - zh：/news/abbott-exact-sciences-data-breach/ 《雅培数据泄露：癌症诊断业务开始通知受影响者》，目标关键词“雅培 数据泄露”“Exact Sciences 数据泄露”
